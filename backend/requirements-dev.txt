@@ -1,0 +1,15 @@
+# Local development: the runtime packages plus the larger optional ones.
+-r requirements.txt
+
+uvicorn[standard]>=0.30
+
+# Better knowledge-base search: the all-MiniLM-L6-v2 embedding model (pulls in PyTorch,
+# which is too large for Vercel's function size limit)
+sentence-transformers>=3.0
+
+# Reading Parquet files in scripts/import_gsm8k_leaderboard.py
+pyarrow>=14
+
+# Tests
+pytest>=8.0
+httpx>=0.27

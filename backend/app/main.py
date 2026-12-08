@@ -25,6 +25,13 @@ settings = get_settings()
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     init_db()
+    if settings.seed_real_experiments:
+        from .seed import seed_real_experiments
+
+        try:
+            seed_real_experiments()
+        except Exception:
+            log.exception("Loading the real-model experiments failed; the app starts without them")
     if os.getenv("SKIP_RAG_BUILD") != "1":
         pipeline.build_in_background()
     log.info("LLM provider: %s", resolve_provider().public())

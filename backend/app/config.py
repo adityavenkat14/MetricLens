@@ -29,15 +29,32 @@ def _load_dotenv(path: Path) -> None:
 
 _load_dotenv(BACKEND_DIR / ".env")
 
+# Vercel sets VERCEL=1. Its deployed code is read-only and only /tmp is writable (and temporary),
+# so everything the app writes goes there.
+ON_VERCEL = os.getenv("VERCEL") == "1"
+WRITABLE_DIR = Path("/tmp/metriclens") if ON_VERCEL else DATA_DIR
+ARXIV_PAPER_URL = "https://arxiv.org/pdf/2304.15004"
+
+
+def _flag(name: str, default: bool) -> bool:
+    value = os.getenv(name, "").strip().lower()
+    return default if not value else value in ("1", "true", "yes")
+
 
 class Settings:
     def __init__(self) -> None:
-        self.database_url: str = os.getenv("DATABASE_URL") or f"sqlite:///{(DATA_DIR / 'metriclens.db').as_posix()}"
-        self.upload_dir: Path = Path(os.getenv("UPLOAD_DIR") or DATA_DIR / "uploads")
+        self.database_url: str = os.getenv("DATABASE_URL") or f"sqlite:///{(WRITABLE_DIR / 'metriclens.db').as_posix()}"
+        self.upload_dir: Path = Path(os.getenv("UPLOAD_DIR") or WRITABLE_DIR / "uploads")
         self.sample_dir: Path = DATA_DIR / "sample"
-        self.papers_dir: Path = DATA_DIR / "papers"
-        self.chroma_dir: Path = Path(os.getenv("CHROMA_DIR") or DATA_DIR / "chroma")
-        self.reports_dir: Path = Path(os.getenv("REPORTS_DIR") or DATA_DIR / "reports")
+        self.external_dir: Path = DATA_DIR / "external"
+        self.papers_dir: Path = Path(os.getenv("PAPERS_DIR") or WRITABLE_DIR / "papers")
+        self.chroma_dir: Path = Path(os.getenv("CHROMA_DIR") or WRITABLE_DIR / "chroma")
+        self.reports_dir: Path = Path(os.getenv("REPORTS_DIR") or WRITABLE_DIR / "reports")
+
+        # Hosted deployments: fetch the paper from arXiv if it is not on disk, and load the three
+        # real-model experiments from data/external/ into an empty database.
+        self.paper_url: str = os.getenv("PAPER_URL", ARXIV_PAPER_URL if ON_VERCEL else "").strip()
+        self.seed_real_experiments: bool = _flag("SEED_REAL_EXPERIMENTS", ON_VERCEL)
 
         # Upload guardrails
         self.max_upload_mb: float = float(os.getenv("MAX_UPLOAD_MB", "10"))
@@ -60,7 +77,7 @@ class Settings:
             o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if o.strip()
         ]
 
-        for d in (self.upload_dir, self.sample_dir, self.papers_dir, self.chroma_dir, self.reports_dir):
+        for d in (self.upload_dir, self.papers_dir, self.chroma_dir, self.reports_dir):
             d.mkdir(parents=True, exist_ok=True)
 
 

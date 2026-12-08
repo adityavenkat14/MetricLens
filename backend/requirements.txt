@@ -1,6 +1,8 @@
-# MetricLens backend (Python 3.11+; developed on 3.12)
+# MetricLens backend runtime (Python 3.11+; developed on 3.12).
+# This is what hosted deployments (Vercel) install. For local development, tests and the
+# import scripts, install requirements-dev.txt instead: it adds the larger packages below.
 fastapi>=0.115,<1
-uvicorn[standard]>=0.30
+uvicorn>=0.30
 python-multipart>=0.0.9
 sqlalchemy>=2.0
 pydantic>=2.7
@@ -10,11 +12,11 @@ pandas>=2.2
 numpy>=1.26
 scipy>=1.12
 
-# Research knowledge base (RAG)
+# Research knowledge base (RAG). Without sentence-transformers (requirements-dev.txt) the
+# knowledge base uses the scikit-learn hashing vectorizer, and the app says so.
 pypdf>=4.0
 chromadb>=1.0
-sentence-transformers>=3.0
-scikit-learn>=1.4        # hashing-vectorizer fallback if the embedding model cannot be loaded
+scikit-learn>=1.4
 
 # PDF reports
 reportlab>=4.0
@@ -23,10 +25,3 @@ matplotlib>=3.8
 # LLM providers (both optional at runtime: without credentials the offline analyst is used)
 anthropic>=1.8
 openai>=1.40             # used only as the client for Groq's OpenAI-compatible endpoint
-
-# Reading Parquet files in scripts/import_gsm8k_leaderboard.py
-pyarrow>=14
-
-# Tests
-pytest>=8.0
-httpx>=0.27

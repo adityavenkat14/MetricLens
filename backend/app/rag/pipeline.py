@@ -225,11 +225,31 @@ def _client():
                                      settings=ChromaSettings(anonymized_telemetry=False))
 
 
+def _fetch_paper_if_missing() -> None:
+    """Hosted deployments do not ship the paper; download it from arXiv when PAPER_URL is set."""
+    s = get_settings()
+    if not s.paper_url or any(s.papers_dir.glob("*.pdf")):
+        return
+    import urllib.request
+
+    target = s.papers_dir / next(iter(MANIFEST))
+    log.info("Downloading the research paper from %s", s.paper_url)
+    req = urllib.request.Request(s.paper_url, headers={"User-Agent": "MetricLens"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = resp.read(30_000_000)
+    if not data.startswith(b"%PDF"):
+        raise ValueError(f"{s.paper_url} did not return a PDF.")
+    tmp = target.with_suffix(".part")
+    tmp.write_bytes(data)
+    tmp.replace(target)
+
+
 # ---------------------------------------------------------------- build / status / retrieve
 def build_index(force: bool = False) -> dict:
     with _lock:
         _state.update(status="building", error=None)
         try:
+            _fetch_paper_if_missing()
             papers = sorted(get_settings().papers_dir.glob("*.pdf"))
             if not papers:
                 raise FileNotFoundError("No PDF found in data/papers/.")

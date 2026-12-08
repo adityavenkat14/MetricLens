@@ -23,7 +23,7 @@ Requirements: **Python 3.11+** (developed on 3.12) and **Node.js 18+** (develope
 
 ```powershell
 cd backend
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
@@ -62,6 +62,8 @@ The backend reads environment variables and an optional `backend/.env` file. Cop
 | `MAX_FIELD_CHARS` | `5000` | Longer text fields are truncated, with a warning. |
 | `EMBEDDING_MODEL` | `sentence-transformers/all-MiniLM-L6-v2` | Embedding model for the knowledge base. If it cannot load, a hashing vectorizer is used and the app says so. |
 | `SKIP_RAG_BUILD` | | Set to `1` to skip building the index at startup. It is then built on first use. |
+| `SEED_REAL_EXPERIMENTS` | on for Vercel, off otherwise | If the database has no datasets, load and evaluate the three real-model datasets in `backend/data/external/` at startup. |
+| `PAPER_URL` | arXiv on Vercel, empty otherwise | If no paper PDF is on disk, download it from this URL before building the knowledge base. |
 | `CORS_ORIGINS` | `http://localhost:5173,http://127.0.0.1:5173` | Allowed browser origins. |
 
 **Claude requests** use server-side fallbacks (`fallbacks="default"`). If the requested model is unavailable, the API can serve a fallback model instead of failing. If a provider call fails for any reason (bad key, network block, rate limit), the agent answers with the offline analyst and says so.
@@ -334,6 +336,22 @@ npm run typecheck
 ```
 
 For a production build of the frontend, run `npm run build` and serve `frontend/dist` behind the same origin as the API. Otherwise, proxy `/api` to the backend.
+
+---
+
+## Deploying to Vercel
+
+`vercel.json` deploys both parts as one Vercel project using **Services**: the FastAPI backend serves `/api/*` and the Vite frontend serves everything else.
+
+1. On vercel.com, import the GitHub repository. Keep **Root Directory** at `./` and the **Services** preset.
+2. Under **Environment Variables**, add `VERCEL_SUPPORT_LARGE_FUNCTIONS` = `1`. The backend's Python packages are close to the normal 500 MB function size limit.
+3. Optional: add `ANTHROPIC_API_KEY` (or `GROQ_API_KEY`) for the LLM analyst. Without one, the offline analyst is used.
+4. Deploy.
+
+How the hosted version differs from a local run:
+
+- Vercel installs `backend/requirements.txt`, which leaves out sentence-transformers (PyTorch is too large). The knowledge base uses the hashing vectorizer, and the paper is downloaded from arXiv on first use.
+- Only `/tmp` is writable, and it is temporary. Each new server instance starts with an empty database and loads the three real-model experiments from `backend/data/external/` (the same validation and evaluation as an upload). Uploads, new experiments, analyses and reports are lost when the instance is recycled, and may not be visible from another instance. For lasting storage, set `DATABASE_URL` to a hosted PostgreSQL database.
 
 ---
 
