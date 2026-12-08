@@ -344,13 +344,12 @@ For a production build of the frontend, run `npm run build` and serve `frontend/
 `vercel.json` deploys both parts as one Vercel project using **Services**: the FastAPI backend serves `/api/*` and the Vite frontend serves everything else.
 
 1. On vercel.com, import the GitHub repository. Keep **Root Directory** at `./` and the **Services** preset.
-2. Under **Environment Variables**, add `VERCEL_SUPPORT_LARGE_FUNCTIONS` = `1`. The backend's Python packages are close to the normal 500 MB function size limit.
-3. Optional: add `ANTHROPIC_API_KEY` (or `GROQ_API_KEY`) for the LLM analyst. Without one, the offline analyst is used.
-4. Deploy.
+2. Optional: under **Environment Variables**, add `ANTHROPIC_API_KEY` (or `GROQ_API_KEY`) for the LLM analyst. Without one, the offline analyst is used.
+3. Deploy.
 
 How the hosted version differs from a local run:
 
-- Vercel installs `backend/requirements.txt`, which leaves out sentence-transformers (PyTorch is too large). The knowledge base uses the hashing vectorizer, and the paper is downloaded from arXiv on first use.
+- Vercel installs `backend/requirements.txt` (about 365 MB unpacked; the Python function limit is 500 MB). It leaves out sentence-transformers and ChromaDB, so the knowledge base uses the hashing vectorizer and an in-memory store with the same cosine search. The paper is downloaded from arXiv on first use.
 - Only `/tmp` is writable, and it is temporary. Each new server instance starts with an empty database and loads the three real-model experiments from `backend/data/external/` (the same validation and evaluation as an upload). Uploads, new experiments, analyses and reports are lost when the instance is recycled, and may not be visible from another instance. For lasting storage, set `DATABASE_URL` to a hosted PostgreSQL database.
 
 ---

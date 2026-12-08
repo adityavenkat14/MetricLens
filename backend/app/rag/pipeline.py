@@ -7,6 +7,8 @@
   embed     sentence-transformers (all-MiniLM-L6-v2 by default, cosine). If the model cannot be loaded, a
             deterministic hashing vectoriser is used instead and the status says so.
   store     ChromaDB persistent collection, embeddings supplied explicitly (no hidden default model).
+            Where ChromaDB is not installed (the Vercel build, to stay under the function size limit), an
+            in-memory NumPy store with the same exact cosine distance is used, and the status says so.
   retrieve  vector similarity, lightly re-ranked by keyword overlap with the question.
 
 Retrieved passages are untrusted document text: they are passed to the LLM inside <research_passage> tags,
@@ -217,7 +219,72 @@ class Embedder:
 _embedder = Embedder()
 
 
+class _MemoryCollection:
+    """The part of a ChromaDB collection this module uses, kept in memory, with exact cosine distance."""
+
+    def __init__(self, metadata: dict | None) -> None:
+        self.metadata = dict(metadata or {})
+        self._ids: list[str] = []
+        self._docs: list[str] = []
+        self._metas: list[dict] = []
+        self._emb = np.zeros((0, 0), dtype=np.float32)
+
+    def count(self) -> int:
+        return len(self._ids)
+
+    def get(self, include: list[str] | None = None) -> dict:
+        return {"ids": list(self._ids), "documents": list(self._docs), "metadatas": list(self._metas)}
+
+    def add(self, ids: list[str], documents: list[str], embeddings: list[list[float]], metadatas: list[dict]) -> None:
+        new = np.asarray(embeddings, dtype=np.float32)
+        self._emb = new if not self._ids else np.vstack([self._emb, new])
+        self._ids += ids
+        self._docs += documents
+        self._metas += metadatas
+
+    def query(self, query_embeddings: list[list[float]], n_results: int, where: dict | None = None,
+              include: list[str] | None = None) -> dict:
+        idx = [i for i, m in enumerate(self._metas) if not where or all(m.get(k) == v for k, v in where.items())]
+        if not idx:
+            return {"ids": [[]], "documents": [[]], "metadatas": [[]], "distances": [[]]}
+        q = np.asarray(query_embeddings[0], dtype=np.float32)
+        emb = self._emb[idx]
+        norms = np.linalg.norm(emb, axis=1) * (np.linalg.norm(q) or 1.0)
+        dist = 1.0 - (emb @ q) / np.where(norms == 0, 1.0, norms)
+        order = [idx[j] for j in np.argsort(dist, kind="stable")[:n_results]]
+        d = {i: float(v) for i, v in zip(idx, dist)}
+        return {"ids": [[self._ids[i] for i in order]], "documents": [[self._docs[i] for i in order]],
+                "metadatas": [[self._metas[i] for i in order]], "distances": [[d[i] for i in order]]}
+
+
+class _MemoryClient:
+    def __init__(self) -> None:
+        self._cols: dict[str, _MemoryCollection] = {}
+
+    def get_or_create_collection(self, name: str, embedding_function=None, metadata: dict | None = None):
+        return self._cols.setdefault(name, _MemoryCollection(metadata))
+
+    def get_collection(self, name: str) -> _MemoryCollection:
+        if name not in self._cols:
+            raise ValueError(f"Collection {name} does not exist.")
+        return self._cols[name]
+
+    def delete_collection(self, name: str) -> None:
+        self._cols.pop(name, None)
+
+
+_memory_client = _MemoryClient()
+
+
+def _has_chromadb() -> bool:
+    import importlib.util
+
+    return importlib.util.find_spec("chromadb") is not None
+
+
 def _client():
+    if not _has_chromadb():
+        return _memory_client
     import chromadb
     from chromadb.config import Settings as ChromaSettings
 
@@ -303,7 +370,8 @@ def status() -> dict:
         meta = MANIFEST.get(pdf.name, {"title": pdf.stem, "authors": "", "year": None, "short": pdf.stem})
         papers.append({"file": pdf.name, **meta})
     return {"status": _state.get("status"), "error": _state.get("error"), "n_chunks": _state.get("n_chunks"),
-            "n_pages": _state.get("n_pages"), "embedder": _state.get("embedder"), "vector_store": "ChromaDB",
+            "n_pages": _state.get("n_pages"), "embedder": _state.get("embedder"),
+            "vector_store": "ChromaDB" if _has_chromadb() else "In-memory NumPy store (ChromaDB not installed)",
             "papers": papers, "topics": TOPICS}
 
 

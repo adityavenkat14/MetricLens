@@ -7,6 +7,9 @@ uvicorn[standard]>=0.30
 # which is too large for Vercel's function size limit)
 sentence-transformers>=3.0
 
+# Persistent vector store for the knowledge base (about 280 MB with its dependencies)
+chromadb>=1.0
+
 # Reading Parquet files in scripts/import_gsm8k_leaderboard.py
 pyarrow>=14
 

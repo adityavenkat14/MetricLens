@@ -12,10 +12,10 @@ pandas>=2.2
 numpy>=1.26
 scipy>=1.12
 
-# Research knowledge base (RAG). Without sentence-transformers (requirements-dev.txt) the
-# knowledge base uses the scikit-learn hashing vectorizer, and the app says so.
+# Research knowledge base (RAG). Without sentence-transformers and chromadb (both in
+# requirements-dev.txt) it uses the scikit-learn hashing vectorizer and an in-memory store,
+# and the app says so. Together they would put the Vercel bundle over its 500 MB limit.
 pypdf>=4.0
-chromadb>=1.0
 scikit-learn>=1.4
 
 # PDF reports

@@ -104,7 +104,7 @@ export default function Knowledge() {
               </div>
               <p className="border-t border-line pt-3 text-xs leading-relaxed text-ink2">
                 Pipeline: PDF text extraction → cleaning → page-aware ~900-character chunks with one-sentence overlap →
-                sentence-transformer embeddings → ChromaDB. The References section is excluded from retrieval.
+                embeddings → vector store (both listed above). The References section is excluded from retrieval.
               </p>
               <Button onClick={rebuild} loading={busy === "build"}><RefreshCw className="size-4" /> Rebuild index</Button>
             </div>
