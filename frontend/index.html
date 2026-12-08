@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MetricLens</title>
+    <meta name="theme-color" content="#0a0e1a" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%239d7cf5'/><stop offset='1' stop-color='%234d8dff'/></linearGradient></defs><rect width='32' height='32' rx='8' fill='url(%23g)'/><circle cx='14' cy='14' r='6.5' fill='none' stroke='white' stroke-width='2.6'/><path d='M19 19l5.5 5.5' stroke='white' stroke-width='2.6' stroke-linecap='round'/></svg>" />
+    <script>
+      // Apply the theme before first paint to avoid a flash. Midnight (dark) is the default; a saved choice wins.
+      (function () {
+        if (localStorage.getItem("ml-theme") !== "light") {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

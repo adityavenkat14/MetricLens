@@ -1,0 +1,19 @@
+model_name,model_size,task,input,expected_output,generated_output
+lens-10M,10M,4-digit addition,What is 7273 + 8316?,15589,55399
+lens-10M,10M,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,i u c v h m l e
+lens-10M,10M,capital cities,What is the capital of France?,Paris,Mumbai
+lens-50M,50M,4-digit addition,What is 7273 + 8316?,15589,15519
+lens-50M,50M,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,d i n b p q a i
+lens-50M,50M,capital cities,What is the capital of France?,Paris,Geneva
+lens-250M,250M,4-digit addition,What is 7273 + 8316?,15589,555519
+lens-250M,250M,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,i v u h m g b
+lens-250M,250M,capital cities,What is the capital of France?,Paris,Paris
+lens-1.2B,1.2B,4-digit addition,What is 7273 + 8316?,15589,155881
+lens-1.2B,1.2B,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,d x j h r q c l
+lens-1.2B,1.2B,capital cities,What is the capital of France?,Paris,Paris
+lens-6B,6B,4-digit addition,What is 7273 + 8316?,15589,15589
+lens-6B,6B,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,d i j b h q j l
+lens-6B,6B,capital cities,What is the capital of France?,Paris,Paris
+lens-30B,30B,4-digit addition,What is 7273 + 8316?,15589,15589
+lens-30B,30B,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,d i j b h q g l
+lens-30B,30B,capital cities,What is the capital of France?,Paris,Lagos

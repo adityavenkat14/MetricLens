@@ -1,0 +1,25 @@
+# Secrets
+.env
+backend/.env
+
+# Runtime data (the demo CSVs in backend/data/sample and the paper in backend/data/papers are kept)
+backend/data/*.db
+backend/data/uploads/
+backend/data/reports/
+backend/data/chroma/
+backend/data/external/raw/
+
+# The research paper is downloaded separately (see README); it is not redistributed here.
+backend/data/papers/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo

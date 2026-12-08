@@ -1,0 +1,1081 @@
+model_name,model_size,task,input,expected_output,generated_output,confidence
+lens-10M,10M,4-digit addition,What is 7273 + 8316?,15589,55399,0.095
+lens-10M,10M,4-digit addition,What is 7377 + 6247?,13624,102648,0.010
+lens-10M,10M,4-digit addition,What is 6525 + 2639?,9164,37687,0.021
+lens-10M,10M,4-digit addition,What is 3029 + 5970?,8999,1899,0.107
+lens-10M,10M,4-digit addition,What is 9712 + 9644?,19356,17356,0.010
+lens-10M,10M,4-digit addition,What is 5934 + 3916?,9850,8550,0.025
+lens-10M,10M,4-digit addition,What is 4811 + 3894?,8705,5701,0.042
+lens-10M,10M,4-digit addition,What is 1279 + 4455?,5734,529645,0.010
+lens-10M,10M,4-digit addition,What is 6948 + 2150?,9098,197,0.042
+lens-10M,10M,4-digit addition,What is 3066 + 1637?,4703,47965,0.031
+lens-10M,10M,4-digit addition,What is 4273 + 3532?,7805,0881,0.010
+lens-10M,10M,4-digit addition,What is 8863 + 8322?,17185,18278,0.077
+lens-10M,10M,4-digit addition,What is 9711 + 6593?,16304,16103,0.120
+lens-10M,10M,4-digit addition,What is 9238 + 2074?,11312,182313,0.044
+lens-10M,10M,4-digit addition,What is 2243 + 9810?,12053,58253,0.138
+lens-10M,10M,4-digit addition,What is 8555 + 9167?,17722,12662,0.010
+lens-10M,10M,4-digit addition,What is 1500 + 3005?,4505,4122,0.033
+lens-10M,10M,4-digit addition,What is 4876 + 2748?,7624,066,0.094
+lens-10M,10M,4-digit addition,What is 2203 + 2133?,4336,498,0.077
+lens-10M,10M,4-digit addition,What is 3302 + 7356?,10658,10458,0.010
+lens-10M,10M,4-digit addition,What is 8865 + 4329?,13194,6319,0.010
+lens-10M,10M,4-digit addition,What is 3990 + 9722?,13712,11317,0.047
+lens-10M,10M,4-digit addition,What is 4467 + 5764?,10231,76704,0.101
+lens-10M,10M,4-digit addition,What is 5416 + 2951?,8367,3861,0.043
+lens-10M,10M,4-digit addition,What is 1919 + 7128?,9047,6079,0.105
+lens-10M,10M,4-digit addition,What is 8778 + 3515?,12293,14093,0.041
+lens-10M,10M,4-digit addition,What is 5816 + 2438?,8254,054,0.072
+lens-10M,10M,4-digit addition,What is 9269 + 7650?,16919,6914,0.010
+lens-10M,10M,4-digit addition,What is 6151 + 5527?,11678,24772,0.134
+lens-10M,10M,4-digit addition,What is 6225 + 5642?,11867,98672,0.010
+lens-10M,10M,4-digit addition,What is 3210 + 3608?,6818,6410,0.122
+lens-10M,10M,4-digit addition,What is 8192 + 2271?,10463,25769,0.080
+lens-10M,10M,4-digit addition,What is 6851 + 4720?,11571,115919,0.153
+lens-10M,10M,4-digit addition,What is 3370 + 9354?,12724,0971295,0.161
+lens-10M,10M,4-digit addition,What is 6684 + 2926?,9610,9810,0.012
+lens-10M,10M,4-digit addition,What is 1339 + 5481?,6820,6870,0.014
+lens-10M,10M,4-digit addition,What is 3931 + 1022?,4953,4333,0.010
+lens-10M,10M,4-digit addition,What is 5610 + 3338?,8948,4910,0.010
+lens-10M,10M,4-digit addition,What is 4281 + 3769?,8050,3050,0.195
+lens-10M,10M,4-digit addition,What is 5117 + 8117?,13234,23954,0.046
+lens-10M,10M,4-digit addition,What is 9355 + 2543?,11898,11897,0.126
+lens-10M,10M,4-digit addition,What is 7951 + 9018?,16969,1889,0.010
+lens-10M,10M,4-digit addition,What is 8022 + 2442?,10464,98604,0.010
+lens-10M,10M,4-digit addition,What is 6148 + 6436?,12584,1948,0.159
+lens-10M,10M,4-digit addition,What is 2919 + 2111?,5030,1730,0.010
+lens-10M,10M,4-digit addition,What is 8961 + 8817?,17778,848,0.010
+lens-10M,10M,4-digit addition,What is 9021 + 2247?,11268,7322,0.100
+lens-10M,10M,4-digit addition,What is 7356 + 5039?,12395,1995,0.010
+lens-10M,10M,4-digit addition,What is 1458 + 8032?,9490,4650,0.172
+lens-10M,10M,4-digit addition,What is 4291 + 6758?,11049,132029,0.042
+lens-10M,10M,4-digit addition,What is 1569 + 4169?,5738,5778,0.010
+lens-10M,10M,4-digit addition,What is 2605 + 2144?,4749,7669,0.093
+lens-10M,10M,4-digit addition,What is 5390 + 3933?,9323,9093,0.115
+lens-10M,10M,4-digit addition,What is 5540 + 4404?,9944,9444,0.020
+lens-10M,10M,4-digit addition,What is 1703 + 5811?,7514,0714,0.015
+lens-10M,10M,4-digit addition,What is 1790 + 7233?,9023,70283,0.010
+lens-10M,10M,4-digit addition,What is 7057 + 7581?,14638,488,0.107
+lens-10M,10M,4-digit addition,What is 1451 + 6461?,7912,692,0.053
+lens-10M,10M,4-digit addition,What is 5104 + 2984?,8088,488,0.070
+lens-10M,10M,4-digit addition,What is 6639 + 9391?,16030,16160,0.010
+lens-10M,10M,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,i u c v h m l e,0.079
+lens-10M,10M,sequence copying,Repeat exactly: j e f r c c z h,j e f r c c z h,j z p r s k h p,0.105
+lens-10M,10M,sequence copying,Repeat exactly: e t h v d r j s,e t h v d r j s,j p a s d w j k,0.010
+lens-10M,10M,sequence copying,Repeat exactly: h b t t e w k p,h b t t e w k p,e b j e k p,0.055
+lens-10M,10M,sequence copying,Repeat exactly: n x i w p d s g,n x i w p d s g,n x v h p d y g,0.010
+lens-10M,10M,sequence copying,Repeat exactly: b r m f v c b z,b r m f v c b z,a r g f p c b z,0.010
+lens-10M,10M,sequence copying,Repeat exactly: p e n s k x x v,p e n s k x x v,x u t k m p x,0.139
+lens-10M,10M,sequence copying,Repeat exactly: l v h t g v d b,l v h t g v d b,m v h t i v d,0.010
+lens-10M,10M,sequence copying,Repeat exactly: y q m c m o t f,y q m c m o t f,n q m b m l l t f,0.010
+lens-10M,10M,sequence copying,Repeat exactly: h g d o b t x a,h g d o b t x a,h f a o h b t x w,0.010
+lens-10M,10M,sequence copying,Repeat exactly: k l u p n q b t,k l u p n q b t,u j c p n q b t,0.010
+lens-10M,10M,sequence copying,Repeat exactly: r g m m s p m y,r g m m s p m y,r i y p p m w,0.029
+lens-10M,10M,sequence copying,Repeat exactly: s j i e d s j e,s j i e d s j e,s g g e d s j e,0.010
+lens-10M,10M,sequence copying,Repeat exactly: v y x q z h o i,v y x q z h o i,v x s u m i,0.010
+lens-10M,10M,sequence copying,Repeat exactly: v o z k y s c q,v o z k y s c q,v o a w y s t q,0.010
+lens-10M,10M,sequence copying,Repeat exactly: u w z n i z a d,u w z n i z a d,u w b i i u z k a d,0.074
+lens-10M,10M,sequence copying,Repeat exactly: j v a r c x r h,j v a r c x r h,b v a r c x r h t,0.010
+lens-10M,10M,sequence copying,Repeat exactly: t c h d i s z u,t c h d i s z u,c h d i p s u,0.043
+lens-10M,10M,sequence copying,Repeat exactly: k r s m f r l b,k r s m f r l b,k e n q s r i,0.010
+lens-10M,10M,sequence copying,Repeat exactly: s k v x j c v m,s k v x j c v m,e p v l z j c m,0.010
+lens-10M,10M,sequence copying,Repeat exactly: a q a o e m r i,a q a o e m r i,p i d g c r a i,0.010
+lens-10M,10M,sequence copying,Repeat exactly: o y u w c x d c,o y u w c x d c,z w j c c d d c,0.065
+lens-10M,10M,sequence copying,Repeat exactly: p d b f v r s g,p d b f v r s g,b q b u r s g l,0.056
+lens-10M,10M,sequence copying,Repeat exactly: i m x t o j z i,i m x t o j z i,i m h m o j z q,0.123
+lens-10M,10M,sequence copying,Repeat exactly: o g w l i l x e,o g w l i l x e,g l l d,0.206
+lens-10M,10M,sequence copying,Repeat exactly: r w x h g p v i,r w x h g p v i,r w c h b j g t i v,0.028
+lens-10M,10M,sequence copying,Repeat exactly: z i s i n r q t,z i s i n r q t,b i d h n r k s,0.010
+lens-10M,10M,sequence copying,Repeat exactly: w g w l e q l o,w g w l e q l o,p g r l e q n o,0.024
+lens-10M,10M,sequence copying,Repeat exactly: d c f c u b i m,d c f c u b i m,d c f c u b i o,0.068
+lens-10M,10M,sequence copying,Repeat exactly: i e i d f l k e,i e i d f l k e,s t r f q g i,0.189
+lens-10M,10M,sequence copying,Repeat exactly: p h u g b p j y,p h u g b p j y,p i u g p j d,0.010
+lens-10M,10M,sequence copying,Repeat exactly: p k q a o r a k,p k q a o r a k,b k k t r a x,0.010
+lens-10M,10M,sequence copying,Repeat exactly: r y k u e h t s,r y k u e h t s,n a m g t h u s t,0.100
+lens-10M,10M,sequence copying,Repeat exactly: z e d i n a t e,z e d i n a t e,z e r a i w,0.010
+lens-10M,10M,sequence copying,Repeat exactly: q e n p f l q t,q e n p f l q t,q d v n u j q z,0.085
+lens-10M,10M,sequence copying,Repeat exactly: u n p v r o f o,u n p v r o f o,j n p j f o x o,0.112
+lens-10M,10M,sequence copying,Repeat exactly: y u v n c h h g,y u v n c h h g,y u v m r n h h,0.018
+lens-10M,10M,sequence copying,Repeat exactly: b z g b w d k t,b z g b w d k t,b z g h w z k t,0.010
+lens-10M,10M,sequence copying,Repeat exactly: j t i d x k x i,j t i d x k x i,x t u x r x i,0.010
+lens-10M,10M,sequence copying,Repeat exactly: x d x s c k g z,x d x s c k g z,k d h s u v g z,0.010
+lens-10M,10M,sequence copying,Repeat exactly: s n e b d v z p,s n e b d v z p,s n e v d g z p,0.010
+lens-10M,10M,sequence copying,Repeat exactly: o f v c t m o h,o f v c t m o h,o f v t m w o h,0.010
+lens-10M,10M,sequence copying,Repeat exactly: b t o i r b s r,b t o i r b s r,b n v i r b s k,0.010
+lens-10M,10M,sequence copying,Repeat exactly: l l b j f p v s,l l b j f p v s,l m b n j q i x s,0.066
+lens-10M,10M,sequence copying,Repeat exactly: p f q h b r b e,p f q h b r b e,p f q i p b b e,0.010
+lens-10M,10M,sequence copying,Repeat exactly: k m j s t m e k,k m j s t m e k,k f j g i n s k a,0.053
+lens-10M,10M,sequence copying,Repeat exactly: v t t f j j m e,v t t f j j m e,f t t f t j m e,0.010
+lens-10M,10M,sequence copying,Repeat exactly: o t v d a g q s,o t v d a g q s,o t v d s u,0.032
+lens-10M,10M,sequence copying,Repeat exactly: d p r x k w o j,d p r x k w o j,m b j x c n o v,0.010
+lens-10M,10M,sequence copying,Repeat exactly: l z n k k m z v,l z n k k m z v,s z n k y g g z v,0.074
+lens-10M,10M,sequence copying,Repeat exactly: u h h r h c k u,u h h r h c k u,a r h t r c j k u,0.010
+lens-10M,10M,sequence copying,Repeat exactly: r d u r x o b m,r d u r x o b m,k u r x q b c,0.118
+lens-10M,10M,sequence copying,Repeat exactly: x x g t g v o d,x x g t g v o d,n k g t g v m d,0.067
+lens-10M,10M,sequence copying,Repeat exactly: e l a w q o g b,e l a w q o g b,e l g a w k m h v o,0.010
+lens-10M,10M,sequence copying,Repeat exactly: w g u r e o w v,w g u r e o w v,k t y r e o f v,0.143
+lens-10M,10M,sequence copying,Repeat exactly: e m w m m k f t,e m w m m k f t,b t w h m h c y j,0.052
+lens-10M,10M,sequence copying,Repeat exactly: t d k e f r a v,t d k e f r a v,b e e k n a k,0.010
+lens-10M,10M,sequence copying,Repeat exactly: a i e l x y o s,a i e l x y o s,o i e l m x p l s,0.010
+lens-10M,10M,sequence copying,Repeat exactly: u t b s b k d e,u t b s b k d e,c t e p b k d e,0.010
+lens-10M,10M,sequence copying,Repeat exactly: a e g z d d o j,a e g z d d o j,v v g b d l j,0.010
+lens-10M,10M,capital cities,What is the capital of France?,Paris,Mumbai,0.311
+lens-10M,10M,capital cities,What is the capital of Japan?,Tokyo,Osaka,0.252
+lens-10M,10M,capital cities,What is the capital of Kenya?,Nairobi,Dubai,0.329
+lens-10M,10M,capital cities,What is the capital of Peru?,Lima,Lima,0.384
+lens-10M,10M,capital cities,What is the capital of Canada?,Ottawa,Ottawa,0.378
+lens-10M,10M,capital cities,What is the capital of Egypt?,Cairo,London,0.320
+lens-10M,10M,capital cities,What is the capital of Norway?,Oslo,Cape Town,0.220
+lens-10M,10M,capital cities,What is the capital of Chile?,Santiago,Porto,0.291
+lens-10M,10M,capital cities,What is the capital of India?,New Delhi,Chicago,0.321
+lens-10M,10M,capital cities,What is the capital of Spain?,Madrid,Madrid,0.219
+lens-10M,10M,capital cities,What is the capital of Italy?,Rome,Munich,0.245
+lens-10M,10M,capital cities,What is the capital of Ghana?,Accra,Porto,0.233
+lens-10M,10M,capital cities,What is the capital of Nepal?,Kathmandu,Osaka,0.277
+lens-10M,10M,capital cities,What is the capital of Cuba?,Havana,Havana,0.346
+lens-10M,10M,capital cities,What is the capital of Poland?,Warsaw,Krakow,0.220
+lens-10M,10M,capital cities,What is the capital of Vietnam?,Hanoi,Rio,0.204
+lens-10M,10M,capital cities,What is the capital of Austria?,Vienna,Vienna,0.271
+lens-10M,10M,capital cities,What is the capital of Greece?,Athens,Mumbai,0.263
+lens-10M,10M,capital cities,What is the capital of Turkey?,Ankara,Ankara,0.257
+lens-10M,10M,capital cities,What is the capital of Mexico?,Mexico City,Lagos,0.185
+lens-10M,10M,capital cities,What is the capital of Brazil?,Brasilia,Sydney,0.354
+lens-10M,10M,capital cities,What is the capital of Sweden?,Stockholm,Porto,0.251
+lens-10M,10M,capital cities,What is the capital of Portugal?,Lisbon,Dubai,0.091
+lens-10M,10M,capital cities,What is the capital of Ireland?,Dublin,Geneva,0.207
+lens-10M,10M,capital cities,What is the capital of Hungary?,Budapest,Milan,0.201
+lens-10M,10M,capital cities,What is the capital of Morocco?,Rabat,Rabat,0.289
+lens-10M,10M,capital cities,What is the capital of Thailand?,Bangkok,Krakow,0.312
+lens-10M,10M,capital cities,What is the capital of Argentina?,Buenos Aires,Krakow,0.203
+lens-10M,10M,capital cities,What is the capital of Finland?,Helsinki,Helsinki,0.382
+lens-10M,10M,capital cities,What is the capital of Iran?,Tehran,Tehran,0.254
+lens-10M,10M,capital cities,What is the capital of Iraq?,Baghdad,Munich,0.180
+lens-10M,10M,capital cities,What is the capital of Qatar?,Doha,Dubai,0.235
+lens-10M,10M,capital cities,What is the capital of Belgium?,Brussels,Brussels,0.383
+lens-10M,10M,capital cities,What is the capital of Denmark?,Copenhagen,London,0.211
+lens-10M,10M,capital cities,What is the capital of Uganda?,Kampala,Milan,0.373
+lens-10M,10M,capital cities,What is the capital of Colombia?,Bogota,Bogota,0.284
+lens-10M,10M,capital cities,What is the capital of Australia?,Canberra,Geneva,0.212
+lens-10M,10M,capital cities,What is the capital of Pakistan?,Islamabad,Osaka,0.264
+lens-10M,10M,capital cities,What is the capital of Nigeria?,Abuja,Munich,0.281
+lens-10M,10M,capital cities,What is the capital of Germany?,Berlin,Berlin,0.264
+lens-10M,10M,capital cities,What is the capital of Romania?,Bucharest,Munich,0.278
+lens-10M,10M,capital cities,What is the capital of Senegal?,Dakar,Milan,0.294
+lens-10M,10M,capital cities,What is the capital of Jordan?,Amman,Geneva,0.230
+lens-10M,10M,capital cities,What is the capital of Lebanon?,Beirut,Milan,0.224
+lens-10M,10M,capital cities,What is the capital of Bolivia?,La Paz,London,0.341
+lens-10M,10M,capital cities,What is the capital of Ukraine?,Kyiv,Kyiv,0.184
+lens-10M,10M,capital cities,What is the capital of Malaysia?,Kuala Lumpur,Krakow,0.373
+lens-10M,10M,capital cities,What is the capital of Tunisia?,Tunis,Lagos,0.329
+lens-10M,10M,capital cities,What is the capital of Ecuador?,Quito,Osaka,0.286
+lens-10M,10M,capital cities,What is the capital of Mongolia?,Ulaanbaatar,Porto,0.321
+lens-10M,10M,capital cities,What is the capital of Iceland?,Reykjavik,Cape Town,0.277
+lens-10M,10M,capital cities,What is the capital of Bulgaria?,Sofia,Dubai,0.127
+lens-10M,10M,capital cities,What is the capital of Croatia?,Zagreb,Munich,0.246
+lens-10M,10M,capital cities,What is the capital of Serbia?,Belgrade,Mumbai,0.211
+lens-10M,10M,capital cities,What is the capital of Ethiopia?,Addis Ababa,Rio,0.386
+lens-10M,10M,capital cities,What is the capital of Venezuela?,Caracas,Sydney,0.162
+lens-10M,10M,capital cities,What is the capital of Uruguay?,Montevideo,Milan,0.260
+lens-10M,10M,capital cities,What is the capital of Paraguay?,Asuncion,Asuncion,0.230
+lens-10M,10M,capital cities,What is the capital of Zambia?,Lusaka,Lagos,0.159
+lens-10M,10M,capital cities,What is the capital of Latvia?,Riga,Geneva,0.253
+lens-50M,50M,4-digit addition,What is 7273 + 8316?,15589,15519,0.181
+lens-50M,50M,4-digit addition,What is 7377 + 6247?,13624,13664,0.045
+lens-50M,50M,4-digit addition,What is 6525 + 2639?,9164,227,0.170
+lens-50M,50M,4-digit addition,What is 3029 + 5970?,8999,8902,0.098
+lens-50M,50M,4-digit addition,What is 9712 + 9644?,19356,133457,0.097
+lens-50M,50M,4-digit addition,What is 5934 + 3916?,9850,9802,0.113
+lens-50M,50M,4-digit addition,What is 4811 + 3894?,8705,8705,0.024
+lens-50M,50M,4-digit addition,What is 1279 + 4455?,5734,9734,0.010
+lens-50M,50M,4-digit addition,What is 6948 + 2150?,9098,093,0.053
+lens-50M,50M,4-digit addition,What is 3066 + 1637?,4703,4793,0.268
+lens-50M,50M,4-digit addition,What is 4273 + 3532?,7805,7078,0.054
+lens-50M,50M,4-digit addition,What is 8863 + 8322?,17185,37885,0.057
+lens-50M,50M,4-digit addition,What is 9711 + 6593?,16304,46104,0.010
+lens-50M,50M,4-digit addition,What is 9238 + 2074?,11312,17412,0.017
+lens-50M,50M,4-digit addition,What is 2243 + 9810?,12053,92093,0.010
+lens-50M,50M,4-digit addition,What is 8555 + 9167?,17722,35322,0.029
+lens-50M,50M,4-digit addition,What is 1500 + 3005?,4505,4595,0.049
+lens-50M,50M,4-digit addition,What is 4876 + 2748?,7624,664,0.162
+lens-50M,50M,4-digit addition,What is 2203 + 2133?,4336,4338,0.069
+lens-50M,50M,4-digit addition,What is 3302 + 7356?,10658,88658,0.066
+lens-50M,50M,4-digit addition,What is 8865 + 4329?,13194,56194,0.010
+lens-50M,50M,4-digit addition,What is 3990 + 9722?,13712,12412,0.010
+lens-50M,50M,4-digit addition,What is 4467 + 5764?,10231,10431,0.010
+lens-50M,50M,4-digit addition,What is 5416 + 2951?,8367,2599,0.058
+lens-50M,50M,4-digit addition,What is 1919 + 7128?,9047,2947,0.105
+lens-50M,50M,4-digit addition,What is 8778 + 3515?,12293,922543,0.010
+lens-50M,50M,4-digit addition,What is 5816 + 2438?,8254,8266,0.163
+lens-50M,50M,4-digit addition,What is 9269 + 7650?,16919,1692,0.049
+lens-50M,50M,4-digit addition,What is 6151 + 5527?,11678,1674,0.081
+lens-50M,50M,4-digit addition,What is 6225 + 5642?,11867,1641,0.151
+lens-50M,50M,4-digit addition,What is 3210 + 3608?,6818,848,0.059
+lens-50M,50M,4-digit addition,What is 8192 + 2271?,10463,22469,0.010
+lens-50M,50M,4-digit addition,What is 6851 + 4720?,11571,51571,0.010
+lens-50M,50M,4-digit addition,What is 3370 + 9354?,12724,14424,0.052
+lens-50M,50M,4-digit addition,What is 6684 + 2926?,9610,9610,0.033
+lens-50M,50M,4-digit addition,What is 1339 + 5481?,6820,321,0.198
+lens-50M,50M,4-digit addition,What is 3931 + 1022?,4953,4113,0.050
+lens-50M,50M,4-digit addition,What is 5610 + 3338?,8948,8988,0.010
+lens-50M,50M,4-digit addition,What is 4281 + 3769?,8050,8050,0.064
+lens-50M,50M,4-digit addition,What is 5117 + 8117?,13234,498,0.072
+lens-50M,50M,4-digit addition,What is 9355 + 2543?,11898,35848,0.121
+lens-50M,50M,4-digit addition,What is 7951 + 9018?,16969,1969,0.010
+lens-50M,50M,4-digit addition,What is 8022 + 2442?,10464,81464,0.045
+lens-50M,50M,4-digit addition,What is 6148 + 6436?,12584,72481,0.010
+lens-50M,50M,4-digit addition,What is 2919 + 2111?,5030,88,0.149
+lens-50M,50M,4-digit addition,What is 8961 + 8817?,17778,178,0.146
+lens-50M,50M,4-digit addition,What is 9021 + 2247?,11268,99240,0.010
+lens-50M,50M,4-digit addition,What is 7356 + 5039?,12395,1291,0.218
+lens-50M,50M,4-digit addition,What is 1458 + 8032?,9490,9390,0.203
+lens-50M,50M,4-digit addition,What is 4291 + 6758?,11049,1810849,0.045
+lens-50M,50M,4-digit addition,What is 1569 + 4169?,5738,17358,0.010
+lens-50M,50M,4-digit addition,What is 2605 + 2144?,4749,5749,0.110
+lens-50M,50M,4-digit addition,What is 5390 + 3933?,9323,9328,0.108
+lens-50M,50M,4-digit addition,What is 5540 + 4404?,9944,9944,0.329
+lens-50M,50M,4-digit addition,What is 1703 + 5811?,7514,6514,0.072
+lens-50M,50M,4-digit addition,What is 1790 + 7233?,9023,963,0.126
+lens-50M,50M,4-digit addition,What is 7057 + 7581?,14638,126308,0.187
+lens-50M,50M,4-digit addition,What is 1451 + 6461?,7912,1512,0.021
+lens-50M,50M,4-digit addition,What is 5104 + 2984?,8088,838,0.069
+lens-50M,50M,4-digit addition,What is 6639 + 9391?,16030,10450,0.076
+lens-50M,50M,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,d i n b p q a i,0.023
+lens-50M,50M,sequence copying,Repeat exactly: j e f r c c z h,j e f r c c z h,e j r a a z h,0.010
+lens-50M,50M,sequence copying,Repeat exactly: e t h v d r j s,e t h v d r j s,n n h p t r,0.156
+lens-50M,50M,sequence copying,Repeat exactly: h b t t e w k p,h b t t e w k p,h b t t e v e p,0.010
+lens-50M,50M,sequence copying,Repeat exactly: n x i w p d s g,n x i w p d s g,l k i i w p d s w,0.134
+lens-50M,50M,sequence copying,Repeat exactly: b r m f v c b z,b r m f v c b z,b r m n v c r n z,0.021
+lens-50M,50M,sequence copying,Repeat exactly: p e n s k x x v,p e n s k x x v,p e j x v v,0.010
+lens-50M,50M,sequence copying,Repeat exactly: l v h t g v d b,l v h t g v d b,l v h q g v x b,0.010
+lens-50M,50M,sequence copying,Repeat exactly: y q m c m o t f,y q m c m o t f,o i m l o q t f,0.016
+lens-50M,50M,sequence copying,Repeat exactly: h g d o b t x a,h g d o b t x a,z g d t g l m a,0.010
+lens-50M,50M,sequence copying,Repeat exactly: k l u p n q b t,k l u p n q b t,s l o p x q h p,0.106
+lens-50M,50M,sequence copying,Repeat exactly: r g m m s p m y,r g m m s p m y,o g m m x r a y,0.010
+lens-50M,50M,sequence copying,Repeat exactly: s j i e d s j e,s j i e d s j e,s j e d s j i,0.010
+lens-50M,50M,sequence copying,Repeat exactly: v y x q z h o i,v y x q z h o i,v y x q z h q i h,0.010
+lens-50M,50M,sequence copying,Repeat exactly: v o z k y s c q,v o z k y s c q,v w y u y s c p,0.010
+lens-50M,50M,sequence copying,Repeat exactly: u w z n i z a d,u w z n i z a d,u w o n i z a,0.010
+lens-50M,50M,sequence copying,Repeat exactly: j v a r c x r h,j v a r c x r h,j a r c y h,0.033
+lens-50M,50M,sequence copying,Repeat exactly: t c h d i s z u,t c h d i s z u,t c r d n d z m,0.010
+lens-50M,50M,sequence copying,Repeat exactly: k r s m f r l b,k r s m f r l b,k c n m i v x l b,0.075
+lens-50M,50M,sequence copying,Repeat exactly: s k v x j c v m,s k v x j c v m,s k v x j i m,0.010
+lens-50M,50M,sequence copying,Repeat exactly: a q a o e m r i,a q a o e m r i,a q a o e m r i,0.010
+lens-50M,50M,sequence copying,Repeat exactly: o y u w c x d c,o y u w c x d c,o y z w c g d c,0.028
+lens-50M,50M,sequence copying,Repeat exactly: p d b f v r s g,p d b f v r s g,q y i f e m s h,0.010
+lens-50M,50M,sequence copying,Repeat exactly: i m x t o j z i,i m x t o j z i,i m x t o g j z i,0.010
+lens-50M,50M,sequence copying,Repeat exactly: o g w l i l x e,o g w l i l x e,o d w x b i l x e,0.010
+lens-50M,50M,sequence copying,Repeat exactly: r w x h g p v i,r w x h g p v i,r b x e g p v i,0.164
+lens-50M,50M,sequence copying,Repeat exactly: z i s i n r q t,z i s i n r q t,s y s n n r q p,0.010
+lens-50M,50M,sequence copying,Repeat exactly: w g w l e q l o,w g w l e q l o,w h w l e h l o,0.010
+lens-50M,50M,sequence copying,Repeat exactly: d c f c u b i m,d c f c u b i m,l w c u b k d,0.010
+lens-50M,50M,sequence copying,Repeat exactly: i e i d f l k e,i e i d f l k e,j e s f d w k k e,0.010
+lens-50M,50M,sequence copying,Repeat exactly: p h u g b p j y,p h u g b p j y,p h q b p j y,0.010
+lens-50M,50M,sequence copying,Repeat exactly: p k q a o r a k,p k q a o r a k,l x q a o r a d,0.145
+lens-50M,50M,sequence copying,Repeat exactly: r y k u e h t s,r y k u e h t s,r y p l e k t d,0.010
+lens-50M,50M,sequence copying,Repeat exactly: z e d i n a t e,z e d i n a t e,z e d t c z u t,0.051
+lens-50M,50M,sequence copying,Repeat exactly: q e n p f l q t,q e n p f l q t,q e n p f h q f,0.070
+lens-50M,50M,sequence copying,Repeat exactly: u n p v r o f o,u n p v r o f o,q n y r v p o b o p,0.038
+lens-50M,50M,sequence copying,Repeat exactly: y u v n c h h g,y u v n c h h g,i u r n l h g,0.023
+lens-50M,50M,sequence copying,Repeat exactly: b z g b w d k t,b z g b w d k t,b z g v w d f t,0.010
+lens-50M,50M,sequence copying,Repeat exactly: j t i d x k x i,j t i d x k x i,l t i p e k n t t,0.010
+lens-50M,50M,sequence copying,Repeat exactly: x d x s c k g z,x d x s c k g z,x d f g c k g z,0.149
+lens-50M,50M,sequence copying,Repeat exactly: s n e b d v z p,s n e b d v z p,s p h b d v i p,0.042
+lens-50M,50M,sequence copying,Repeat exactly: o f v c t m o h,o f v c t m o h,l o v n t h h n,0.010
+lens-50M,50M,sequence copying,Repeat exactly: b t o i r b s r,b t o i r b s r,b q o i r k s q c,0.010
+lens-50M,50M,sequence copying,Repeat exactly: l l b j f p v s,l l b j f p v s,i b f m o v,0.010
+lens-50M,50M,sequence copying,Repeat exactly: p f q h b r b e,p f q h b r b e,p f q h m r d e,0.010
+lens-50M,50M,sequence copying,Repeat exactly: k m j s t m e k,k m j s t m e k,s m j s t m e k,0.010
+lens-50M,50M,sequence copying,Repeat exactly: v t t f j j m e,v t t f j j m e,v s t j f m e,0.053
+lens-50M,50M,sequence copying,Repeat exactly: o t v d a g q s,o t v d a g q s,o t v r k g f s,0.037
+lens-50M,50M,sequence copying,Repeat exactly: d p r x k w o j,d p r x k w o j,d r x r w w j,0.010
+lens-50M,50M,sequence copying,Repeat exactly: l z n k k m z v,l z n k k m z v,b z n k v m r k,0.109
+lens-50M,50M,sequence copying,Repeat exactly: u h h r h c k u,u h h r h c k u,u h v r i u,0.042
+lens-50M,50M,sequence copying,Repeat exactly: r d u r x o b m,r d u r x o b m,r d c r x b t,0.019
+lens-50M,50M,sequence copying,Repeat exactly: x x g t g v o d,x x g t g v o d,x x g t g o o x,0.113
+lens-50M,50M,sequence copying,Repeat exactly: e l a w q o g b,e l a w q o g b,e l a m q o a p,0.010
+lens-50M,50M,sequence copying,Repeat exactly: w g u r e o w v,w g u r e o w v,w w u s y c o w,0.010
+lens-50M,50M,sequence copying,Repeat exactly: e m w m m k f t,e m w m m k f t,e m f m m k u t k,0.010
+lens-50M,50M,sequence copying,Repeat exactly: t d k e f r a v,t d k e f r a v,t d k e k y a u,0.043
+lens-50M,50M,sequence copying,Repeat exactly: a i e l x y o s,a i e l x y o s,a i k i u y o s,0.071
+lens-50M,50M,sequence copying,Repeat exactly: u t b s b k d e,u t b s b k d e,x b b k d e,0.105
+lens-50M,50M,sequence copying,Repeat exactly: a e g z d d o j,a e g z d d o j,a g g z u r o j,0.010
+lens-50M,50M,capital cities,What is the capital of France?,Paris,Geneva,0.432
+lens-50M,50M,capital cities,What is the capital of Japan?,Tokyo,Tokyo,0.221
+lens-50M,50M,capital cities,What is the capital of Kenya?,Nairobi,Nairobi,0.256
+lens-50M,50M,capital cities,What is the capital of Peru?,Lima,Lagos,0.401
+lens-50M,50M,capital cities,What is the capital of Canada?,Ottawa,Chicago,0.353
+lens-50M,50M,capital cities,What is the capital of Egypt?,Cairo,Porto,0.438
+lens-50M,50M,capital cities,What is the capital of Norway?,Oslo,Oslo,0.446
+lens-50M,50M,capital cities,What is the capital of Chile?,Santiago,Krakow,0.417
+lens-50M,50M,capital cities,What is the capital of India?,New Delhi,Milan,0.391
+lens-50M,50M,capital cities,What is the capital of Spain?,Madrid,Osaka,0.496
+lens-50M,50M,capital cities,What is the capital of Italy?,Rome,Lagos,0.335
+lens-50M,50M,capital cities,What is the capital of Ghana?,Accra,Accra,0.390
+lens-50M,50M,capital cities,What is the capital of Nepal?,Kathmandu,Osaka,0.477
+lens-50M,50M,capital cities,What is the capital of Cuba?,Havana,Porto,0.467
+lens-50M,50M,capital cities,What is the capital of Poland?,Warsaw,Warsaw,0.469
+lens-50M,50M,capital cities,What is the capital of Vietnam?,Hanoi,Munich,0.350
+lens-50M,50M,capital cities,What is the capital of Austria?,Vienna,Vienna,0.367
+lens-50M,50M,capital cities,What is the capital of Greece?,Athens,Osaka,0.434
+lens-50M,50M,capital cities,What is the capital of Turkey?,Ankara,Ankara,0.440
+lens-50M,50M,capital cities,What is the capital of Mexico?,Mexico City,Mexico City,0.538
+lens-50M,50M,capital cities,What is the capital of Brazil?,Brasilia,Osaka,0.404
+lens-50M,50M,capital cities,What is the capital of Sweden?,Stockholm,Stockholm,0.349
+lens-50M,50M,capital cities,What is the capital of Portugal?,Lisbon,Lisbon,0.239
+lens-50M,50M,capital cities,What is the capital of Ireland?,Dublin,Dublin,0.359
+lens-50M,50M,capital cities,What is the capital of Hungary?,Budapest,Budapest,0.397
+lens-50M,50M,capital cities,What is the capital of Morocco?,Rabat,Sydney,0.388
+lens-50M,50M,capital cities,What is the capital of Thailand?,Bangkok,Bangkok,0.392
+lens-50M,50M,capital cities,What is the capital of Argentina?,Buenos Aires,Buenos Aires,0.239
+lens-50M,50M,capital cities,What is the capital of Finland?,Helsinki,Osaka,0.445
+lens-50M,50M,capital cities,What is the capital of Iran?,Tehran,Milan,0.220
+lens-50M,50M,capital cities,What is the capital of Iraq?,Baghdad,Baghdad,0.253
+lens-50M,50M,capital cities,What is the capital of Qatar?,Doha,Porto,0.443
+lens-50M,50M,capital cities,What is the capital of Belgium?,Brussels,Brussels,0.411
+lens-50M,50M,capital cities,What is the capital of Denmark?,Copenhagen,London,0.399
+lens-50M,50M,capital cities,What is the capital of Uganda?,Kampala,Geneva,0.296
+lens-50M,50M,capital cities,What is the capital of Colombia?,Bogota,Bogota,0.443
+lens-50M,50M,capital cities,What is the capital of Australia?,Canberra,Osaka,0.412
+lens-50M,50M,capital cities,What is the capital of Pakistan?,Islamabad,Geneva,0.392
+lens-50M,50M,capital cities,What is the capital of Nigeria?,Abuja,Abuja,0.306
+lens-50M,50M,capital cities,What is the capital of Germany?,Berlin,Berlin,0.435
+lens-50M,50M,capital cities,What is the capital of Romania?,Bucharest,London,0.439
+lens-50M,50M,capital cities,What is the capital of Senegal?,Dakar,Dakar,0.374
+lens-50M,50M,capital cities,What is the capital of Jordan?,Amman,Amman,0.302
+lens-50M,50M,capital cities,What is the capital of Lebanon?,Beirut,Lagos,0.465
+lens-50M,50M,capital cities,What is the capital of Bolivia?,La Paz,Krakow,0.327
+lens-50M,50M,capital cities,What is the capital of Ukraine?,Kyiv,London,0.301
+lens-50M,50M,capital cities,What is the capital of Malaysia?,Kuala Lumpur,Kuala Lumpur,0.411
+lens-50M,50M,capital cities,What is the capital of Tunisia?,Tunis,Dubai,0.410
+lens-50M,50M,capital cities,What is the capital of Ecuador?,Quito,Toronto,0.254
+lens-50M,50M,capital cities,What is the capital of Mongolia?,Ulaanbaatar,Porto,0.523
+lens-50M,50M,capital cities,What is the capital of Iceland?,Reykjavik,Reykjavik,0.332
+lens-50M,50M,capital cities,What is the capital of Bulgaria?,Sofia,Dubai,0.367
+lens-50M,50M,capital cities,What is the capital of Croatia?,Zagreb,Zagreb,0.292
+lens-50M,50M,capital cities,What is the capital of Serbia?,Belgrade,Porto,0.387
+lens-50M,50M,capital cities,What is the capital of Ethiopia?,Addis Ababa,Milan,0.320
+lens-50M,50M,capital cities,What is the capital of Venezuela?,Caracas,Chicago,0.419
+lens-50M,50M,capital cities,What is the capital of Uruguay?,Montevideo,Cape Town,0.588
+lens-50M,50M,capital cities,What is the capital of Paraguay?,Asuncion,Milan,0.483
+lens-50M,50M,capital cities,What is the capital of Zambia?,Lusaka,Milan,0.367
+lens-50M,50M,capital cities,What is the capital of Latvia?,Riga,Riga,0.356
+lens-250M,250M,4-digit addition,What is 7273 + 8316?,15589,555519,0.191
+lens-250M,250M,4-digit addition,What is 7377 + 6247?,13624,15034,0.056
+lens-250M,250M,4-digit addition,What is 6525 + 2639?,9164,9721,0.104
+lens-250M,250M,4-digit addition,What is 3029 + 5970?,8999,8990,0.134
+lens-250M,250M,4-digit addition,What is 9712 + 9644?,19356,1956,0.220
+lens-250M,250M,4-digit addition,What is 5934 + 3916?,9850,9750,0.022
+lens-250M,250M,4-digit addition,What is 4811 + 3894?,8705,8705,0.107
+lens-250M,250M,4-digit addition,What is 1279 + 4455?,5734,379,0.252
+lens-250M,250M,4-digit addition,What is 6948 + 2150?,9098,9098,0.061
+lens-250M,250M,4-digit addition,What is 3066 + 1637?,4703,470,0.079
+lens-250M,250M,4-digit addition,What is 4273 + 3532?,7805,780,0.258
+lens-250M,250M,4-digit addition,What is 8863 + 8322?,17185,17145,0.065
+lens-250M,250M,4-digit addition,What is 9711 + 6593?,16304,17307,0.119
+lens-250M,250M,4-digit addition,What is 9238 + 2074?,11312,41313,0.185
+lens-250M,250M,4-digit addition,What is 2243 + 9810?,12053,120730,0.149
+lens-250M,250M,4-digit addition,What is 8555 + 9167?,17722,17743,0.177
+lens-250M,250M,4-digit addition,What is 1500 + 3005?,4505,4406,0.172
+lens-250M,250M,4-digit addition,What is 4876 + 2748?,7624,7624,0.074
+lens-250M,250M,4-digit addition,What is 2203 + 2133?,4336,036,0.168
+lens-250M,250M,4-digit addition,What is 3302 + 7356?,10658,0658,0.102
+lens-250M,250M,4-digit addition,What is 8865 + 4329?,13194,13394,0.104
+lens-250M,250M,4-digit addition,What is 3990 + 9722?,13712,13262,0.088
+lens-250M,250M,4-digit addition,What is 4467 + 5764?,10231,80731,0.030
+lens-250M,250M,4-digit addition,What is 5416 + 2951?,8367,8367,0.205
+lens-250M,250M,4-digit addition,What is 1919 + 7128?,9047,92047,0.204
+lens-250M,250M,4-digit addition,What is 8778 + 3515?,12293,18293,0.222
+lens-250M,250M,4-digit addition,What is 5816 + 2438?,8254,8155,0.067
+lens-250M,250M,4-digit addition,What is 9269 + 7650?,16919,1789859,0.081
+lens-250M,250M,4-digit addition,What is 6151 + 5527?,11678,11678,0.181
+lens-250M,250M,4-digit addition,What is 6225 + 5642?,11867,4824,0.033
+lens-250M,250M,4-digit addition,What is 3210 + 3608?,6818,6818,0.167
+lens-250M,250M,4-digit addition,What is 8192 + 2271?,10463,10463,0.059
+lens-250M,250M,4-digit addition,What is 6851 + 4720?,11571,11501,0.131
+lens-250M,250M,4-digit addition,What is 3370 + 9354?,12724,12724,0.118
+lens-250M,250M,4-digit addition,What is 6684 + 2926?,9610,6610,0.154
+lens-250M,250M,4-digit addition,What is 1339 + 5481?,6820,9824,0.153
+lens-250M,250M,4-digit addition,What is 3931 + 1022?,4953,796,0.237
+lens-250M,250M,4-digit addition,What is 5610 + 3338?,8948,8978,0.163
+lens-250M,250M,4-digit addition,What is 4281 + 3769?,8050,8157,0.178
+lens-250M,250M,4-digit addition,What is 5117 + 8117?,13234,13946,0.108
+lens-250M,250M,4-digit addition,What is 9355 + 2543?,11898,11298,0.205
+lens-250M,250M,4-digit addition,What is 7951 + 9018?,16969,3696,0.061
+lens-250M,250M,4-digit addition,What is 8022 + 2442?,10464,10064,0.010
+lens-250M,250M,4-digit addition,What is 6148 + 6436?,12584,12584,0.105
+lens-250M,250M,4-digit addition,What is 2919 + 2111?,5030,3030,0.205
+lens-250M,250M,4-digit addition,What is 8961 + 8817?,17778,11773,0.010
+lens-250M,250M,4-digit addition,What is 9021 + 2247?,11268,11958,0.112
+lens-250M,250M,4-digit addition,What is 7356 + 5039?,12395,1395,0.307
+lens-250M,250M,4-digit addition,What is 1458 + 8032?,9490,9280,0.028
+lens-250M,250M,4-digit addition,What is 4291 + 6758?,11049,14046,0.205
+lens-250M,250M,4-digit addition,What is 1569 + 4169?,5738,5738,0.154
+lens-250M,250M,4-digit addition,What is 2605 + 2144?,4749,4749,0.092
+lens-250M,250M,4-digit addition,What is 5390 + 3933?,9323,9388,0.160
+lens-250M,250M,4-digit addition,What is 5540 + 4404?,9944,9940,0.115
+lens-250M,250M,4-digit addition,What is 1703 + 5811?,7514,7514,0.136
+lens-250M,250M,4-digit addition,What is 1790 + 7233?,9023,90022,0.166
+lens-250M,250M,4-digit addition,What is 7057 + 7581?,14638,14638,0.225
+lens-250M,250M,4-digit addition,What is 1451 + 6461?,7912,7912,0.181
+lens-250M,250M,4-digit addition,What is 5104 + 2984?,8088,80880,0.049
+lens-250M,250M,4-digit addition,What is 6639 + 9391?,16030,1047,0.132
+lens-250M,250M,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,i v u h m g b,0.010
+lens-250M,250M,sequence copying,Repeat exactly: j e f r c c z h,j e f r c c z h,j e w r s w t,0.016
+lens-250M,250M,sequence copying,Repeat exactly: e t h v d r j s,e t h v d r j s,e t v v d n j s,0.010
+lens-250M,250M,sequence copying,Repeat exactly: h b t t e w k p,h b t t e w k p,d h t u y k p,0.032
+lens-250M,250M,sequence copying,Repeat exactly: n x i w p d s g,n x i w p d s g,n x x e j s g,0.097
+lens-250M,250M,sequence copying,Repeat exactly: b r m f v c b z,b r m f v c b z,b r m f v c b e,0.115
+lens-250M,250M,sequence copying,Repeat exactly: p e n s k x x v,p e n s k x x v,z e h s u x v,0.010
+lens-250M,250M,sequence copying,Repeat exactly: l v h t g v d b,l v h t g v d b,l v t g x l b,0.010
+lens-250M,250M,sequence copying,Repeat exactly: y q m c m o t f,y q m c m o t f,y o m l c l m z t l,0.046
+lens-250M,250M,sequence copying,Repeat exactly: h g d o b t x a,h g d o b t x a,h g d o b l x a,0.010
+lens-250M,250M,sequence copying,Repeat exactly: k l u p n q b t,k l u p n q b t,q m p n q n t,0.118
+lens-250M,250M,sequence copying,Repeat exactly: r g m m s p m y,r g m m s p m y,r g m m s f y,0.010
+lens-250M,250M,sequence copying,Repeat exactly: s j i e d s j e,s j i e d s j e,s n i z d t j e,0.010
+lens-250M,250M,sequence copying,Repeat exactly: v y x q z h o i,v y x q z h o i,v y q z h t,0.010
+lens-250M,250M,sequence copying,Repeat exactly: v o z k y s c q,v o z k y s c q,v s z k y s c q,0.057
+lens-250M,250M,sequence copying,Repeat exactly: u w z n i z a d,u w z n i z a d,u w z n i g a d,0.109
+lens-250M,250M,sequence copying,Repeat exactly: j v a r c x r h,j v a r c x r h,j v a r l u x,0.010
+lens-250M,250M,sequence copying,Repeat exactly: t c h d i s z u,t c h d i s z u,t c w d h s z u,0.031
+lens-250M,250M,sequence copying,Repeat exactly: k r s m f r l b,k r s m f r l b,k r w m f k l b,0.097
+lens-250M,250M,sequence copying,Repeat exactly: s k v x j c v m,s k v x j c v m,y k v z j y e m,0.010
+lens-250M,250M,sequence copying,Repeat exactly: a q a o e m r i,a q a o e m r i,l q a t m r i,0.010
+lens-250M,250M,sequence copying,Repeat exactly: o y u w c x d c,o y u w c x d c,y y u w c x d c,0.010
+lens-250M,250M,sequence copying,Repeat exactly: p d b f v r s g,p d b f v r s g,p d b f v r g g,0.010
+lens-250M,250M,sequence copying,Repeat exactly: i m x t o j z i,i m x t o j z i,i m x t o p e i,0.066
+lens-250M,250M,sequence copying,Repeat exactly: o g w l i l x e,o g w l i l x e,o g w l i l l b,0.010
+lens-250M,250M,sequence copying,Repeat exactly: r w x h g p v i,r w x h g p v i,r y n h g n v j s,0.075
+lens-250M,250M,sequence copying,Repeat exactly: z i s i n r q t,z i s i n r q t,z v n s i n r s a,0.086
+lens-250M,250M,sequence copying,Repeat exactly: w g w l e q l o,w g w l e q l o,i x w q o r l o,0.010
+lens-250M,250M,sequence copying,Repeat exactly: d c f c u b i m,d c f c u b i m,c f j u b i m,0.010
+lens-250M,250M,sequence copying,Repeat exactly: i e i d f l k e,i e i d f l k e,i f i d f l k e,0.010
+lens-250M,250M,sequence copying,Repeat exactly: p h u g b p j y,p h u g b p j y,p h u u k b o j y c,0.010
+lens-250M,250M,sequence copying,Repeat exactly: p k q a o r a k,p k q a o r a k,h e q a o r a t,0.198
+lens-250M,250M,sequence copying,Repeat exactly: r y k u e h t s,r y k u e h t s,r y e u x h t s,0.010
+lens-250M,250M,sequence copying,Repeat exactly: z e d i n a t e,z e d i n a t e,z e c b n k j e,0.139
+lens-250M,250M,sequence copying,Repeat exactly: q e n p f l q t,q e n p f l q t,q e n p f h q t,0.010
+lens-250M,250M,sequence copying,Repeat exactly: u n p v r o f o,u n p v r o f o,u n g v r o r o,0.111
+lens-250M,250M,sequence copying,Repeat exactly: y u v n c h h g,y u v n c h h g,y u v n r e d g,0.010
+lens-250M,250M,sequence copying,Repeat exactly: b z g b w d k t,b z g b w d k t,o z v x w x v,0.010
+lens-250M,250M,sequence copying,Repeat exactly: j t i d x k x i,j t i d x k x i,f t e p n x k x i,0.018
+lens-250M,250M,sequence copying,Repeat exactly: x d x s c k g z,x d x s c k g z,d d x s q u g z,0.010
+lens-250M,250M,sequence copying,Repeat exactly: s n e b d v z p,s n e b d v z p,s e b d v z p,0.101
+lens-250M,250M,sequence copying,Repeat exactly: o f v c t m o h,o f v c t m o h,m f v c t r o h,0.010
+lens-250M,250M,sequence copying,Repeat exactly: b t o i r b s r,b t o i r b s r,b t o i v p x s i r,0.010
+lens-250M,250M,sequence copying,Repeat exactly: l l b j f p v s,l l b j f p v s,l u m f p v s,0.030
+lens-250M,250M,sequence copying,Repeat exactly: p f q h b r b e,p f q h b r b e,p f h u b j b c,0.179
+lens-250M,250M,sequence copying,Repeat exactly: k m j s t m e k,k m j s t m e k,k c g s t l e v,0.194
+lens-250M,250M,sequence copying,Repeat exactly: v t t f j j m e,v t t f j j m e,v t t m j j m k,0.019
+lens-250M,250M,sequence copying,Repeat exactly: o t v d a g q s,o t v d a g q s,u t r d a g k z,0.071
+lens-250M,250M,sequence copying,Repeat exactly: d p r x k w o j,d p r x k w o j,d x r x k w o j,0.010
+lens-250M,250M,sequence copying,Repeat exactly: l z n k k m z v,l z n k k m z v,l z n k a k b z v,0.027
+lens-250M,250M,sequence copying,Repeat exactly: u h h r h c k u,u h h r h c k u,a i h r h c k i,0.054
+lens-250M,250M,sequence copying,Repeat exactly: r d u r x o b m,r d u r x o b m,r b u r y x o m b j,0.111
+lens-250M,250M,sequence copying,Repeat exactly: x x g t g v o d,x x g t g v o d,r o g t d v o d,0.070
+lens-250M,250M,sequence copying,Repeat exactly: e l a w q o g b,e l a w q o g b,b l z w q o c b h,0.056
+lens-250M,250M,sequence copying,Repeat exactly: w g u r e o w v,w g u r e o w v,w n b x v r w v,0.010
+lens-250M,250M,sequence copying,Repeat exactly: e m w m m k f t,e m w m m k f t,e m x f m f t,0.057
+lens-250M,250M,sequence copying,Repeat exactly: t d k e f r a v,t d k e f r a v,l d k f r j v,0.010
+lens-250M,250M,sequence copying,Repeat exactly: a i e l x y o s,a i e l x y o s,a i h l x y o s,0.127
+lens-250M,250M,sequence copying,Repeat exactly: u t b s b k d e,u t b s b k d e,u t b w r o d e,0.224
+lens-250M,250M,sequence copying,Repeat exactly: a e g z d d o j,a e g z d d o j,a e g z d d z o j,0.010
+lens-250M,250M,capital cities,What is the capital of France?,Paris,Paris,0.405
+lens-250M,250M,capital cities,What is the capital of Japan?,Tokyo,Geneva,0.577
+lens-250M,250M,capital cities,What is the capital of Kenya?,Nairobi,Nairobi,0.557
+lens-250M,250M,capital cities,What is the capital of Peru?,Lima,Osaka,0.450
+lens-250M,250M,capital cities,What is the capital of Canada?,Ottawa,Ottawa,0.618
+lens-250M,250M,capital cities,What is the capital of Egypt?,Cairo,Cairo,0.498
+lens-250M,250M,capital cities,What is the capital of Norway?,Oslo,Krakow,0.611
+lens-250M,250M,capital cities,What is the capital of Chile?,Santiago,Dubai,0.369
+lens-250M,250M,capital cities,What is the capital of India?,New Delhi,Munich,0.423
+lens-250M,250M,capital cities,What is the capital of Spain?,Madrid,Madrid,0.679
+lens-250M,250M,capital cities,What is the capital of Italy?,Rome,Munich,0.355
+lens-250M,250M,capital cities,What is the capital of Ghana?,Accra,Accra,0.584
+lens-250M,250M,capital cities,What is the capital of Nepal?,Kathmandu,Chicago,0.426
+lens-250M,250M,capital cities,What is the capital of Cuba?,Havana,London,0.563
+lens-250M,250M,capital cities,What is the capital of Poland?,Warsaw,Porto,0.450
+lens-250M,250M,capital cities,What is the capital of Vietnam?,Hanoi,Cape Town,0.410
+lens-250M,250M,capital cities,What is the capital of Austria?,Vienna,Vienna,0.578
+lens-250M,250M,capital cities,What is the capital of Greece?,Athens,Athens,0.550
+lens-250M,250M,capital cities,What is the capital of Turkey?,Ankara,Ankara,0.689
+lens-250M,250M,capital cities,What is the capital of Mexico?,Mexico City,Cape Town,0.444
+lens-250M,250M,capital cities,What is the capital of Brazil?,Brasilia,Brasilia,0.480
+lens-250M,250M,capital cities,What is the capital of Sweden?,Stockholm,Stockholm,0.437
+lens-250M,250M,capital cities,What is the capital of Portugal?,Lisbon,Lisbon,0.586
+lens-250M,250M,capital cities,What is the capital of Ireland?,Dublin,Dublin,0.383
+lens-250M,250M,capital cities,What is the capital of Hungary?,Budapest,Budapest,0.448
+lens-250M,250M,capital cities,What is the capital of Morocco?,Rabat,Rabat,0.447
+lens-250M,250M,capital cities,What is the capital of Thailand?,Bangkok,London,0.468
+lens-250M,250M,capital cities,What is the capital of Argentina?,Buenos Aires,Chicago,0.586
+lens-250M,250M,capital cities,What is the capital of Finland?,Helsinki,Osaka,0.520
+lens-250M,250M,capital cities,What is the capital of Iran?,Tehran,Sydney,0.676
+lens-250M,250M,capital cities,What is the capital of Iraq?,Baghdad,Porto,0.557
+lens-250M,250M,capital cities,What is the capital of Qatar?,Doha,Doha,0.522
+lens-250M,250M,capital cities,What is the capital of Belgium?,Brussels,Osaka,0.589
+lens-250M,250M,capital cities,What is the capital of Denmark?,Copenhagen,Lagos,0.491
+lens-250M,250M,capital cities,What is the capital of Uganda?,Kampala,Kampala,0.635
+lens-250M,250M,capital cities,What is the capital of Colombia?,Bogota,Bogota,0.547
+lens-250M,250M,capital cities,What is the capital of Australia?,Canberra,Canberra,0.435
+lens-250M,250M,capital cities,What is the capital of Pakistan?,Islamabad,Islamabad,0.406
+lens-250M,250M,capital cities,What is the capital of Nigeria?,Abuja,Abuja,0.550
+lens-250M,250M,capital cities,What is the capital of Germany?,Berlin,Chicago,0.396
+lens-250M,250M,capital cities,What is the capital of Romania?,Bucharest,Bucharest,0.468
+lens-250M,250M,capital cities,What is the capital of Senegal?,Dakar,Dakar,0.549
+lens-250M,250M,capital cities,What is the capital of Jordan?,Amman,Munich,0.483
+lens-250M,250M,capital cities,What is the capital of Lebanon?,Beirut,Beirut,0.434
+lens-250M,250M,capital cities,What is the capital of Bolivia?,La Paz,La Paz,0.373
+lens-250M,250M,capital cities,What is the capital of Ukraine?,Kyiv,Milan,0.448
+lens-250M,250M,capital cities,What is the capital of Malaysia?,Kuala Lumpur,Kuala Lumpur,0.425
+lens-250M,250M,capital cities,What is the capital of Tunisia?,Tunis,Tunis,0.369
+lens-250M,250M,capital cities,What is the capital of Ecuador?,Quito,Chicago,0.492
+lens-250M,250M,capital cities,What is the capital of Mongolia?,Ulaanbaatar,Mumbai,0.457
+lens-250M,250M,capital cities,What is the capital of Iceland?,Reykjavik,Reykjavik,0.305
+lens-250M,250M,capital cities,What is the capital of Bulgaria?,Sofia,Milan,0.597
+lens-250M,250M,capital cities,What is the capital of Croatia?,Zagreb,Zagreb,0.541
+lens-250M,250M,capital cities,What is the capital of Serbia?,Belgrade,London,0.457
+lens-250M,250M,capital cities,What is the capital of Ethiopia?,Addis Ababa,Toronto,0.485
+lens-250M,250M,capital cities,What is the capital of Venezuela?,Caracas,Caracas,0.471
+lens-250M,250M,capital cities,What is the capital of Uruguay?,Montevideo,Milan,0.639
+lens-250M,250M,capital cities,What is the capital of Paraguay?,Asuncion,Rio,0.526
+lens-250M,250M,capital cities,What is the capital of Zambia?,Lusaka,Lusaka,0.482
+lens-250M,250M,capital cities,What is the capital of Latvia?,Riga,Riga,0.672
+lens-1.2B,1.2B,4-digit addition,What is 7273 + 8316?,15589,155881,0.101
+lens-1.2B,1.2B,4-digit addition,What is 7377 + 6247?,13624,16624,0.146
+lens-1.2B,1.2B,4-digit addition,What is 6525 + 2639?,9164,6564,0.264
+lens-1.2B,1.2B,4-digit addition,What is 3029 + 5970?,8999,8291,0.377
+lens-1.2B,1.2B,4-digit addition,What is 9712 + 9644?,19356,49354,0.269
+lens-1.2B,1.2B,4-digit addition,What is 5934 + 3916?,9850,9850,0.256
+lens-1.2B,1.2B,4-digit addition,What is 4811 + 3894?,8705,8705,0.390
+lens-1.2B,1.2B,4-digit addition,What is 1279 + 4455?,5734,5734,0.403
+lens-1.2B,1.2B,4-digit addition,What is 6948 + 2150?,9098,9098,0.330
+lens-1.2B,1.2B,4-digit addition,What is 3066 + 1637?,4703,4703,0.258
+lens-1.2B,1.2B,4-digit addition,What is 4273 + 3532?,7805,7708,0.267
+lens-1.2B,1.2B,4-digit addition,What is 8863 + 8322?,17185,17185,0.241
+lens-1.2B,1.2B,4-digit addition,What is 9711 + 6593?,16304,16314,0.209
+lens-1.2B,1.2B,4-digit addition,What is 9238 + 2074?,11312,71312,0.246
+lens-1.2B,1.2B,4-digit addition,What is 2243 + 9810?,12053,12385,0.077
+lens-1.2B,1.2B,4-digit addition,What is 8555 + 9167?,17722,10722,0.237
+lens-1.2B,1.2B,4-digit addition,What is 1500 + 3005?,4505,4506,0.310
+lens-1.2B,1.2B,4-digit addition,What is 4876 + 2748?,7624,5614,0.337
+lens-1.2B,1.2B,4-digit addition,What is 2203 + 2133?,4336,4336,0.253
+lens-1.2B,1.2B,4-digit addition,What is 3302 + 7356?,10658,10658,0.152
+lens-1.2B,1.2B,4-digit addition,What is 8865 + 4329?,13194,14194,0.217
+lens-1.2B,1.2B,4-digit addition,What is 3990 + 9722?,13712,73412,0.455
+lens-1.2B,1.2B,4-digit addition,What is 4467 + 5764?,10231,10271,0.234
+lens-1.2B,1.2B,4-digit addition,What is 5416 + 2951?,8367,83697,0.433
+lens-1.2B,1.2B,4-digit addition,What is 1919 + 7128?,9047,9042,0.212
+lens-1.2B,1.2B,4-digit addition,What is 8778 + 3515?,12293,1223,0.300
+lens-1.2B,1.2B,4-digit addition,What is 5816 + 2438?,8254,8254,0.285
+lens-1.2B,1.2B,4-digit addition,What is 9269 + 7650?,16919,9691,0.233
+lens-1.2B,1.2B,4-digit addition,What is 6151 + 5527?,11678,11628,0.283
+lens-1.2B,1.2B,4-digit addition,What is 6225 + 5642?,11867,11867,0.331
+lens-1.2B,1.2B,4-digit addition,What is 3210 + 3608?,6818,6518,0.277
+lens-1.2B,1.2B,4-digit addition,What is 8192 + 2271?,10463,10413,0.178
+lens-1.2B,1.2B,4-digit addition,What is 6851 + 4720?,11571,18571,0.119
+lens-1.2B,1.2B,4-digit addition,What is 3370 + 9354?,12724,12724,0.378
+lens-1.2B,1.2B,4-digit addition,What is 6684 + 2926?,9610,9910,0.259
+lens-1.2B,1.2B,4-digit addition,What is 1339 + 5481?,6820,68012,0.336
+lens-1.2B,1.2B,4-digit addition,What is 3931 + 1022?,4953,4953,0.355
+lens-1.2B,1.2B,4-digit addition,What is 5610 + 3338?,8948,8948,0.362
+lens-1.2B,1.2B,4-digit addition,What is 4281 + 3769?,8050,8052,0.232
+lens-1.2B,1.2B,4-digit addition,What is 5117 + 8117?,13234,13234,0.275
+lens-1.2B,1.2B,4-digit addition,What is 9355 + 2543?,11898,11498,0.263
+lens-1.2B,1.2B,4-digit addition,What is 7951 + 9018?,16969,146969,0.161
+lens-1.2B,1.2B,4-digit addition,What is 8022 + 2442?,10464,10404,0.152
+lens-1.2B,1.2B,4-digit addition,What is 6148 + 6436?,12584,12584,0.294
+lens-1.2B,1.2B,4-digit addition,What is 2919 + 2111?,5030,5030,0.354
+lens-1.2B,1.2B,4-digit addition,What is 8961 + 8817?,17778,17278,0.087
+lens-1.2B,1.2B,4-digit addition,What is 9021 + 2247?,11268,110268,0.194
+lens-1.2B,1.2B,4-digit addition,What is 7356 + 5039?,12395,12395,0.011
+lens-1.2B,1.2B,4-digit addition,What is 1458 + 8032?,9490,9495,0.251
+lens-1.2B,1.2B,4-digit addition,What is 4291 + 6758?,11049,11049,0.268
+lens-1.2B,1.2B,4-digit addition,What is 1569 + 4169?,5738,5736,0.528
+lens-1.2B,1.2B,4-digit addition,What is 2605 + 2144?,4749,7749,0.187
+lens-1.2B,1.2B,4-digit addition,What is 5390 + 3933?,9323,9013,0.433
+lens-1.2B,1.2B,4-digit addition,What is 5540 + 4404?,9944,9941,0.359
+lens-1.2B,1.2B,4-digit addition,What is 1703 + 5811?,7514,8514,0.230
+lens-1.2B,1.2B,4-digit addition,What is 1790 + 7233?,9023,9323,0.307
+lens-1.2B,1.2B,4-digit addition,What is 7057 + 7581?,14638,14638,0.147
+lens-1.2B,1.2B,4-digit addition,What is 1451 + 6461?,7912,7982,0.339
+lens-1.2B,1.2B,4-digit addition,What is 5104 + 2984?,8088,8084,0.261
+lens-1.2B,1.2B,4-digit addition,What is 6639 + 9391?,16030,19939,0.145
+lens-1.2B,1.2B,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,d x j h r q c l,0.176
+lens-1.2B,1.2B,sequence copying,Repeat exactly: j e f r c c z h,j e f r c c z h,j e f r c c z h,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: e t h v d r j s,e t h v d r j s,e z h v d r s,0.192
+lens-1.2B,1.2B,sequence copying,Repeat exactly: h b t t e w k p,h b t t e w k p,j b t t w w k p,0.138
+lens-1.2B,1.2B,sequence copying,Repeat exactly: n x i w p d s g,n x i w p d s g,n x i w q p d s q g,0.099
+lens-1.2B,1.2B,sequence copying,Repeat exactly: b r m f v c b z,b r m f v c b z,b k m f v c b r,0.168
+lens-1.2B,1.2B,sequence copying,Repeat exactly: p e n s k x x v,p e n s k x x v,p e s s k x u,0.124
+lens-1.2B,1.2B,sequence copying,Repeat exactly: l v h t g v d b,l v h t g v d b,l v h t g f l b,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: y q m c m o t f,y q m c m o t f,y q m c t c t f,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: h g d o b t x a,h g d o b t x a,h g b o q a x a,0.192
+lens-1.2B,1.2B,sequence copying,Repeat exactly: k l u p n q b t,k l u p n q b t,l u h s d q b y,0.108
+lens-1.2B,1.2B,sequence copying,Repeat exactly: r g m m s p m y,r g m m s p m y,j g m m s p m q,0.183
+lens-1.2B,1.2B,sequence copying,Repeat exactly: s j i e d s j e,s j i e d s j e,p j i e d u s b j e,0.036
+lens-1.2B,1.2B,sequence copying,Repeat exactly: v y x q z h o i,v y x q z h o i,v y x q z h o i,0.196
+lens-1.2B,1.2B,sequence copying,Repeat exactly: v o z k y s c q,v o z k y s c q,x h z k i s c q,0.022
+lens-1.2B,1.2B,sequence copying,Repeat exactly: u w z n i z a d,u w z n i z a d,u f e n i z a d,0.145
+lens-1.2B,1.2B,sequence copying,Repeat exactly: j v a r c x r h,j v a r c x r h,j v a r c x r h,0.129
+lens-1.2B,1.2B,sequence copying,Repeat exactly: t c h d i s z u,t c h d i s z u,t c h d i s z u,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: k r s m f r l b,k r s m f r l b,k r s m l f c l b,0.037
+lens-1.2B,1.2B,sequence copying,Repeat exactly: s k v x j c v m,s k v x j c v m,s k u x j c v c,0.150
+lens-1.2B,1.2B,sequence copying,Repeat exactly: a q a o e m r i,a q a o e m r i,a q a e m r i,0.077
+lens-1.2B,1.2B,sequence copying,Repeat exactly: o y u w c x d c,o y u w c x d c,o y u w c v d c,0.249
+lens-1.2B,1.2B,sequence copying,Repeat exactly: p d b f v r s g,p d b f v r s g,p d b f v r k g,0.257
+lens-1.2B,1.2B,sequence copying,Repeat exactly: i m x t o j z i,i m x t o j z i,i m x r o j z i,0.165
+lens-1.2B,1.2B,sequence copying,Repeat exactly: o g w l i l x e,o g w l i l x e,p g w l r n j x l,0.094
+lens-1.2B,1.2B,sequence copying,Repeat exactly: r w x h g p v i,r w x h g p v i,r w x h m f i,0.183
+lens-1.2B,1.2B,sequence copying,Repeat exactly: z i s i n r q t,z i s i n r q t,z i s i l r q t,0.128
+lens-1.2B,1.2B,sequence copying,Repeat exactly: w g w l e q l o,w g w l e q l o,w g w l e q b a o t,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: d c f c u b i m,d c f c u b i m,k c b f x b i m,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: i e i d f l k e,i e i d f l k e,g e t d f l j e,0.223
+lens-1.2B,1.2B,sequence copying,Repeat exactly: p h u g b p j y,p h u g b p j y,p h u r b p j y,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: p k q a o r a k,p k q a o r a k,h k z o o r a k,0.161
+lens-1.2B,1.2B,sequence copying,Repeat exactly: r y k u e h t s,r y k u e h t s,r y k c c h t s,0.198
+lens-1.2B,1.2B,sequence copying,Repeat exactly: z e d i n a t e,z e d i n a t e,s e d i n a z e,0.090
+lens-1.2B,1.2B,sequence copying,Repeat exactly: q e n p f l q t,q e n p f l q t,q c n p f f q t,0.185
+lens-1.2B,1.2B,sequence copying,Repeat exactly: u n p v r o f o,u n p v r o f o,u l p v x w f o,0.209
+lens-1.2B,1.2B,sequence copying,Repeat exactly: y u v n c h h g,y u v n c h h g,y u v g c h h x,0.298
+lens-1.2B,1.2B,sequence copying,Repeat exactly: b z g b w d k t,b z g b w d k t,b z g b w w x t,0.095
+lens-1.2B,1.2B,sequence copying,Repeat exactly: j t i d x k x i,j t i d x k x i,f t i d x m x i,0.120
+lens-1.2B,1.2B,sequence copying,Repeat exactly: x d x s c k g z,x d x s c k g z,r x s c k g z,0.210
+lens-1.2B,1.2B,sequence copying,Repeat exactly: s n e b d v z p,s n e b d v z p,s m e b d v z p,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: o f v c t m o h,o f v c t m o h,c f v c n m o h,0.090
+lens-1.2B,1.2B,sequence copying,Repeat exactly: b t o i r b s r,b t o i r b s r,b t o i r b s r,0.035
+lens-1.2B,1.2B,sequence copying,Repeat exactly: l l b j f p v s,l l b j f p v s,l l l j f p v s,0.150
+lens-1.2B,1.2B,sequence copying,Repeat exactly: p f q h b r b e,p f q h b r b e,p c q h m r b e,0.170
+lens-1.2B,1.2B,sequence copying,Repeat exactly: k m j s t m e k,k m j s t m e k,o m l s t m s k,0.087
+lens-1.2B,1.2B,sequence copying,Repeat exactly: v t t f j j m e,v t t f j j m e,v t c f i v m e,0.128
+lens-1.2B,1.2B,sequence copying,Repeat exactly: o t v d a g q s,o t v d a g q s,o t v d a g q s,0.140
+lens-1.2B,1.2B,sequence copying,Repeat exactly: d p r x k w o j,d p r x k w o j,d p r x k x w o j,0.154
+lens-1.2B,1.2B,sequence copying,Repeat exactly: l z n k k m z v,l z n k k m z v,l z n k k m z d v,0.262
+lens-1.2B,1.2B,sequence copying,Repeat exactly: u h h r h c k u,u h h r h c k u,u h h r h y k u,0.208
+lens-1.2B,1.2B,sequence copying,Repeat exactly: r d u r x o b m,r d u r x o b m,r d u r x o b l m,0.133
+lens-1.2B,1.2B,sequence copying,Repeat exactly: x x g t g v o d,x x g t g v o d,x k f t g v o d,0.010
+lens-1.2B,1.2B,sequence copying,Repeat exactly: e l a w q o g b,e l a w q o g b,e l a w q o g b,0.058
+lens-1.2B,1.2B,sequence copying,Repeat exactly: w g u r e o w v,w g u r e o w v,w g k r k o w v,0.113
+lens-1.2B,1.2B,sequence copying,Repeat exactly: e m w m m k f t,e m w m m k f t,e m w m m q f t,0.137
+lens-1.2B,1.2B,sequence copying,Repeat exactly: t d k e f r a v,t d k e f r a v,t w l x e f r o,0.184
+lens-1.2B,1.2B,sequence copying,Repeat exactly: a i e l x y o s,a i e l x y o s,a i e l n y l s,0.213
+lens-1.2B,1.2B,sequence copying,Repeat exactly: u t b s b k d e,u t b s b k d e,u t b s k d e,0.193
+lens-1.2B,1.2B,sequence copying,Repeat exactly: a e g z d d o j,a e g z d d o j,a c g z d d n h j,0.049
+lens-1.2B,1.2B,capital cities,What is the capital of France?,Paris,Paris,0.621
+lens-1.2B,1.2B,capital cities,What is the capital of Japan?,Tokyo,Krakow,0.635
+lens-1.2B,1.2B,capital cities,What is the capital of Kenya?,Nairobi,Nairobi,0.600
+lens-1.2B,1.2B,capital cities,What is the capital of Peru?,Lima,Dubai,0.484
+lens-1.2B,1.2B,capital cities,What is the capital of Canada?,Ottawa,Ottawa,0.692
+lens-1.2B,1.2B,capital cities,What is the capital of Egypt?,Cairo,Cairo,0.598
+lens-1.2B,1.2B,capital cities,What is the capital of Norway?,Oslo,Oslo,0.575
+lens-1.2B,1.2B,capital cities,What is the capital of Chile?,Santiago,Krakow,0.526
+lens-1.2B,1.2B,capital cities,What is the capital of India?,New Delhi,New Delhi,0.583
+lens-1.2B,1.2B,capital cities,What is the capital of Spain?,Madrid,Mumbai,0.627
+lens-1.2B,1.2B,capital cities,What is the capital of Italy?,Rome,Rome,0.466
+lens-1.2B,1.2B,capital cities,What is the capital of Ghana?,Accra,Accra,0.778
+lens-1.2B,1.2B,capital cities,What is the capital of Nepal?,Kathmandu,Toronto,0.696
+lens-1.2B,1.2B,capital cities,What is the capital of Cuba?,Havana,Havana,0.613
+lens-1.2B,1.2B,capital cities,What is the capital of Poland?,Warsaw,Rio,0.612
+lens-1.2B,1.2B,capital cities,What is the capital of Vietnam?,Hanoi,Hanoi,0.555
+lens-1.2B,1.2B,capital cities,What is the capital of Austria?,Vienna,Vienna,0.558
+lens-1.2B,1.2B,capital cities,What is the capital of Greece?,Athens,Sydney,0.676
+lens-1.2B,1.2B,capital cities,What is the capital of Turkey?,Ankara,Ankara,0.689
+lens-1.2B,1.2B,capital cities,What is the capital of Mexico?,Mexico City,Geneva,0.590
+lens-1.2B,1.2B,capital cities,What is the capital of Brazil?,Brasilia,Brasilia,0.629
+lens-1.2B,1.2B,capital cities,What is the capital of Sweden?,Stockholm,Sydney,0.609
+lens-1.2B,1.2B,capital cities,What is the capital of Portugal?,Lisbon,Lisbon,0.588
+lens-1.2B,1.2B,capital cities,What is the capital of Ireland?,Dublin,Chicago,0.578
+lens-1.2B,1.2B,capital cities,What is the capital of Hungary?,Budapest,Budapest,0.533
+lens-1.2B,1.2B,capital cities,What is the capital of Morocco?,Rabat,Rabat,0.627
+lens-1.2B,1.2B,capital cities,What is the capital of Thailand?,Bangkok,Cape Town,0.558
+lens-1.2B,1.2B,capital cities,What is the capital of Argentina?,Buenos Aires,Toronto,0.706
+lens-1.2B,1.2B,capital cities,What is the capital of Finland?,Helsinki,Helsinki,0.686
+lens-1.2B,1.2B,capital cities,What is the capital of Iran?,Tehran,Tehran,0.652
+lens-1.2B,1.2B,capital cities,What is the capital of Iraq?,Baghdad,Mumbai,0.642
+lens-1.2B,1.2B,capital cities,What is the capital of Qatar?,Doha,London,0.625
+lens-1.2B,1.2B,capital cities,What is the capital of Belgium?,Brussels,Sydney,0.676
+lens-1.2B,1.2B,capital cities,What is the capital of Denmark?,Copenhagen,Copenhagen,0.532
+lens-1.2B,1.2B,capital cities,What is the capital of Uganda?,Kampala,Lagos,0.690
+lens-1.2B,1.2B,capital cities,What is the capital of Colombia?,Bogota,Toronto,0.599
+lens-1.2B,1.2B,capital cities,What is the capital of Australia?,Canberra,Canberra,0.619
+lens-1.2B,1.2B,capital cities,What is the capital of Pakistan?,Islamabad,Islamabad,0.630
+lens-1.2B,1.2B,capital cities,What is the capital of Nigeria?,Abuja,Abuja,0.605
+lens-1.2B,1.2B,capital cities,What is the capital of Germany?,Berlin,Berlin,0.616
+lens-1.2B,1.2B,capital cities,What is the capital of Romania?,Bucharest,Bucharest,0.665
+lens-1.2B,1.2B,capital cities,What is the capital of Senegal?,Dakar,Dakar,0.474
+lens-1.2B,1.2B,capital cities,What is the capital of Jordan?,Amman,Amman,0.447
+lens-1.2B,1.2B,capital cities,What is the capital of Lebanon?,Beirut,Beirut,0.662
+lens-1.2B,1.2B,capital cities,What is the capital of Bolivia?,La Paz,Rio,0.657
+lens-1.2B,1.2B,capital cities,What is the capital of Ukraine?,Kyiv,Kyiv,0.648
+lens-1.2B,1.2B,capital cities,What is the capital of Malaysia?,Kuala Lumpur,Munich,0.703
+lens-1.2B,1.2B,capital cities,What is the capital of Tunisia?,Tunis,Tunis,0.642
+lens-1.2B,1.2B,capital cities,What is the capital of Ecuador?,Quito,Quito,0.754
+lens-1.2B,1.2B,capital cities,What is the capital of Mongolia?,Ulaanbaatar,Osaka,0.675
+lens-1.2B,1.2B,capital cities,What is the capital of Iceland?,Reykjavik,Munich,0.618
+lens-1.2B,1.2B,capital cities,What is the capital of Bulgaria?,Sofia,Sofia,0.611
+lens-1.2B,1.2B,capital cities,What is the capital of Croatia?,Zagreb,Milan,0.603
+lens-1.2B,1.2B,capital cities,What is the capital of Serbia?,Belgrade,Sydney,0.695
+lens-1.2B,1.2B,capital cities,What is the capital of Ethiopia?,Addis Ababa,Addis Ababa,0.612
+lens-1.2B,1.2B,capital cities,What is the capital of Venezuela?,Caracas,Caracas,0.496
+lens-1.2B,1.2B,capital cities,What is the capital of Uruguay?,Montevideo,Montevideo,0.602
+lens-1.2B,1.2B,capital cities,What is the capital of Paraguay?,Asuncion,Asuncion,0.633
+lens-1.2B,1.2B,capital cities,What is the capital of Zambia?,Lusaka,Lagos,0.772
+lens-1.2B,1.2B,capital cities,What is the capital of Latvia?,Riga,Riga,0.669
+lens-6B,6B,4-digit addition,What is 7273 + 8316?,15589,15589,0.450
+lens-6B,6B,4-digit addition,What is 7377 + 6247?,13624,11623,0.456
+lens-6B,6B,4-digit addition,What is 6525 + 2639?,9164,95164,0.349
+lens-6B,6B,4-digit addition,What is 3029 + 5970?,8999,8995,0.614
+lens-6B,6B,4-digit addition,What is 9712 + 9644?,19356,19356,0.262
+lens-6B,6B,4-digit addition,What is 5934 + 3916?,9850,9810,0.562
+lens-6B,6B,4-digit addition,What is 4811 + 3894?,8705,89705,0.615
+lens-6B,6B,4-digit addition,What is 1279 + 4455?,5734,734,0.588
+lens-6B,6B,4-digit addition,What is 6948 + 2150?,9098,9097,0.599
+lens-6B,6B,4-digit addition,What is 3066 + 1637?,4703,4733,0.684
+lens-6B,6B,4-digit addition,What is 4273 + 3532?,7805,7805,0.527
+lens-6B,6B,4-digit addition,What is 8863 + 8322?,17185,17175,0.554
+lens-6B,6B,4-digit addition,What is 9711 + 6593?,16304,16305,0.475
+lens-6B,6B,4-digit addition,What is 9238 + 2074?,11312,11212,0.400
+lens-6B,6B,4-digit addition,What is 2243 + 9810?,12053,12093,0.443
+lens-6B,6B,4-digit addition,What is 8555 + 9167?,17722,17722,0.548
+lens-6B,6B,4-digit addition,What is 1500 + 3005?,4505,4505,0.513
+lens-6B,6B,4-digit addition,What is 4876 + 2748?,7624,7624,0.544
+lens-6B,6B,4-digit addition,What is 2203 + 2133?,4336,4306,0.647
+lens-6B,6B,4-digit addition,What is 3302 + 7356?,10658,1256,0.475
+lens-6B,6B,4-digit addition,What is 8865 + 4329?,13194,13194,0.420
+lens-6B,6B,4-digit addition,What is 3990 + 9722?,13712,13712,0.424
+lens-6B,6B,4-digit addition,What is 4467 + 5764?,10231,10231,0.540
+lens-6B,6B,4-digit addition,What is 5416 + 2951?,8367,8367,0.436
+lens-6B,6B,4-digit addition,What is 1919 + 7128?,9047,0047,0.566
+lens-6B,6B,4-digit addition,What is 8778 + 3515?,12293,122393,0.420
+lens-6B,6B,4-digit addition,What is 5816 + 2438?,8254,8244,0.621
+lens-6B,6B,4-digit addition,What is 9269 + 7650?,16919,1619,0.451
+lens-6B,6B,4-digit addition,What is 6151 + 5527?,11678,191678,0.488
+lens-6B,6B,4-digit addition,What is 6225 + 5642?,11867,11866,0.331
+lens-6B,6B,4-digit addition,What is 3210 + 3608?,6818,6808,0.576
+lens-6B,6B,4-digit addition,What is 8192 + 2271?,10463,10463,0.569
+lens-6B,6B,4-digit addition,What is 6851 + 4720?,11571,11571,0.607
+lens-6B,6B,4-digit addition,What is 3370 + 9354?,12724,14724,0.447
+lens-6B,6B,4-digit addition,What is 6684 + 2926?,9610,9610,0.584
+lens-6B,6B,4-digit addition,What is 1339 + 5481?,6820,6820,0.490
+lens-6B,6B,4-digit addition,What is 3931 + 1022?,4953,4913,0.630
+lens-6B,6B,4-digit addition,What is 5610 + 3338?,8948,4948,0.584
+lens-6B,6B,4-digit addition,What is 4281 + 3769?,8050,8050,0.582
+lens-6B,6B,4-digit addition,What is 5117 + 8117?,13234,13234,0.429
+lens-6B,6B,4-digit addition,What is 9355 + 2543?,11898,11898,0.439
+lens-6B,6B,4-digit addition,What is 7951 + 9018?,16969,62969,0.521
+lens-6B,6B,4-digit addition,What is 8022 + 2442?,10464,102464,0.557
+lens-6B,6B,4-digit addition,What is 6148 + 6436?,12584,12584,0.425
+lens-6B,6B,4-digit addition,What is 2919 + 2111?,5030,5130,0.505
+lens-6B,6B,4-digit addition,What is 8961 + 8817?,17778,16778,0.494
+lens-6B,6B,4-digit addition,What is 9021 + 2247?,11268,21268,0.495
+lens-6B,6B,4-digit addition,What is 7356 + 5039?,12395,12395,0.395
+lens-6B,6B,4-digit addition,What is 1458 + 8032?,9490,9494,0.628
+lens-6B,6B,4-digit addition,What is 4291 + 6758?,11049,11019,0.489
+lens-6B,6B,4-digit addition,What is 1569 + 4169?,5738,5038,0.430
+lens-6B,6B,4-digit addition,What is 2605 + 2144?,4749,6749,0.489
+lens-6B,6B,4-digit addition,What is 5390 + 3933?,9323,9323,0.744
+lens-6B,6B,4-digit addition,What is 5540 + 4404?,9944,9964,0.603
+lens-6B,6B,4-digit addition,What is 1703 + 5811?,7514,9514,0.622
+lens-6B,6B,4-digit addition,What is 1790 + 7233?,9023,9023,0.615
+lens-6B,6B,4-digit addition,What is 7057 + 7581?,14638,13638,0.382
+lens-6B,6B,4-digit addition,What is 1451 + 6461?,7912,7912,0.653
+lens-6B,6B,4-digit addition,What is 5104 + 2984?,8088,8088,0.583
+lens-6B,6B,4-digit addition,What is 6639 + 9391?,16030,16030,0.460
+lens-6B,6B,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,d i j b h q j l,0.136
+lens-6B,6B,sequence copying,Repeat exactly: j e f r c c z h,j e f r c c z h,j j e f r c c z h,0.284
+lens-6B,6B,sequence copying,Repeat exactly: e t h v d r j s,e t h v d r j s,e t h v d r j s,0.282
+lens-6B,6B,sequence copying,Repeat exactly: h b t t e w k p,h b t t e w k p,h b t t e w d k p,0.351
+lens-6B,6B,sequence copying,Repeat exactly: n x i w p d s g,n x i w p d s g,n x i w p p l g,0.300
+lens-6B,6B,sequence copying,Repeat exactly: b r m f v c b z,b r m f v c b z,b r m f v c b z,0.442
+lens-6B,6B,sequence copying,Repeat exactly: p e n s k x x v,p e n s k x x v,p e n s k x h m,0.346
+lens-6B,6B,sequence copying,Repeat exactly: l v h t g v d b,l v h t g v d b,m v h d t g b d b,0.355
+lens-6B,6B,sequence copying,Repeat exactly: y q m c m o t f,y q m c m o t f,y q m c m o t f,0.314
+lens-6B,6B,sequence copying,Repeat exactly: h g d o b t x a,h g d o b t x a,h g d o b t s u,0.246
+lens-6B,6B,sequence copying,Repeat exactly: k l u p n q b t,k l u p n q b t,k h u p n q b t,0.271
+lens-6B,6B,sequence copying,Repeat exactly: r g m m s p m y,r g m m s p m y,r e g m s p m y,0.316
+lens-6B,6B,sequence copying,Repeat exactly: s j i e d s j e,s j i e d s j e,s j i e d s j e,0.328
+lens-6B,6B,sequence copying,Repeat exactly: v y x q z h o i,v y x q z h o i,v y i x q z o g i,0.400
+lens-6B,6B,sequence copying,Repeat exactly: v o z k y s c q,v o z k y s c q,v o z k y s c q,0.344
+lens-6B,6B,sequence copying,Repeat exactly: u w z n i z a d,u w z n i z a d,u w z n i z a d,0.272
+lens-6B,6B,sequence copying,Repeat exactly: j v a r c x r h,j v a r c x r h,j v a r b x r h,0.335
+lens-6B,6B,sequence copying,Repeat exactly: t c h d i s z u,t c h d i s z u,t h d i s z u,0.285
+lens-6B,6B,sequence copying,Repeat exactly: k r s m f r l b,k r s m f r l b,k r s m f r l b,0.280
+lens-6B,6B,sequence copying,Repeat exactly: s k v x j c v m,s k v x j c v m,s k v x j c v m,0.360
+lens-6B,6B,sequence copying,Repeat exactly: a q a o e m r i,a q a o e m r i,q a o e m r i,0.244
+lens-6B,6B,sequence copying,Repeat exactly: o y u w c x d c,o y u w c x d c,o y u w c x f i c,0.404
+lens-6B,6B,sequence copying,Repeat exactly: p d b f v r s g,p d b f v r s g,p d b f v r s g,0.484
+lens-6B,6B,sequence copying,Repeat exactly: i m x t o j z i,i m x t o j z i,i m p t o l z i,0.300
+lens-6B,6B,sequence copying,Repeat exactly: o g w l i l x e,o g w l i l x e,o g w l i l x e,0.203
+lens-6B,6B,sequence copying,Repeat exactly: r w x h g p v i,r w x h g p v i,r h x h g p v i,0.462
+lens-6B,6B,sequence copying,Repeat exactly: z i s i n r q t,z i s i n r q t,z i s i n i q,0.182
+lens-6B,6B,sequence copying,Repeat exactly: w g w l e q l o,w g w l e q l o,n g w l e q l o,0.320
+lens-6B,6B,sequence copying,Repeat exactly: d c f c u b i m,d c f c u b i m,d c f c u b i t,0.309
+lens-6B,6B,sequence copying,Repeat exactly: i e i d f l k e,i e i d f l k e,i e i d f l k e,0.373
+lens-6B,6B,sequence copying,Repeat exactly: p h u g b p j y,p h u g b p j y,p h u g b r j y,0.376
+lens-6B,6B,sequence copying,Repeat exactly: p k q a o r a k,p k q a o r a k,p k r a o r a k,0.494
+lens-6B,6B,sequence copying,Repeat exactly: r y k u e h t s,r y k u e h t s,p y k u e b k s,0.361
+lens-6B,6B,sequence copying,Repeat exactly: z e d i n a t e,z e d i n a t e,z e d r n a t e,0.297
+lens-6B,6B,sequence copying,Repeat exactly: q e n p f l q t,q e n p f l q t,q e n p f l q t,0.348
+lens-6B,6B,sequence copying,Repeat exactly: u n p v r o f o,u n p v r o f o,u n p v r o f o,0.453
+lens-6B,6B,sequence copying,Repeat exactly: y u v n c h h g,y u v n c h h g,y u v n c w h g,0.224
+lens-6B,6B,sequence copying,Repeat exactly: b z g b w d k t,b z g b w d k t,b q g b w d k t,0.306
+lens-6B,6B,sequence copying,Repeat exactly: j t i d x k x i,j t i d x k x i,j t i d x k x i,0.370
+lens-6B,6B,sequence copying,Repeat exactly: x d x s c k g z,x d x s c k g z,x d x s c k g z,0.219
+lens-6B,6B,sequence copying,Repeat exactly: s n e b d v z p,s n e b d v z p,s p e b d v z k,0.365
+lens-6B,6B,sequence copying,Repeat exactly: o f v c t m o h,o f v c t m o h,o f v c t m o h,0.478
+lens-6B,6B,sequence copying,Repeat exactly: b t o i r b s r,b t o i r b s r,b t o i r b s r,0.445
+lens-6B,6B,sequence copying,Repeat exactly: l l b j f p v s,l l b j f p v s,l l p j f h o s,0.351
+lens-6B,6B,sequence copying,Repeat exactly: p f q h b r b e,p f q h b r b e,p f q h b r b e,0.177
+lens-6B,6B,sequence copying,Repeat exactly: k m j s t m e k,k m j s t m e k,k c j s t m e k,0.318
+lens-6B,6B,sequence copying,Repeat exactly: v t t f j j m e,v t t f j j m e,v h t f j j m m,0.385
+lens-6B,6B,sequence copying,Repeat exactly: o t v d a g q s,o t v d a g q s,y t p v a g q s,0.286
+lens-6B,6B,sequence copying,Repeat exactly: d p r x k w o j,d p r x k w o j,d p r a k w w j,0.424
+lens-6B,6B,sequence copying,Repeat exactly: l z n k k m z v,l z n k k m z v,c z n k k m z v,0.161
+lens-6B,6B,sequence copying,Repeat exactly: u h h r h c k u,u h h r h c k u,u h a h r h c k c,0.396
+lens-6B,6B,sequence copying,Repeat exactly: r d u r x o b m,r d u r x o b m,r d u r x o b m,0.186
+lens-6B,6B,sequence copying,Repeat exactly: x x g t g v o d,x x g t g v o d,x x g t g v o d,0.342
+lens-6B,6B,sequence copying,Repeat exactly: e l a w q o g b,e l a w q o g b,e l a w q o g b,0.398
+lens-6B,6B,sequence copying,Repeat exactly: w g u r e o w v,w g u r e o w v,w g u r e o e w v,0.269
+lens-6B,6B,sequence copying,Repeat exactly: e m w m m k f t,e m w m m k f t,e m w m m k n g,0.374
+lens-6B,6B,sequence copying,Repeat exactly: t d k e f r a v,t d k e f r a v,t d k j f r a v,0.361
+lens-6B,6B,sequence copying,Repeat exactly: a i e l x y o s,a i e l x y o s,a i e l x y o h,0.154
+lens-6B,6B,sequence copying,Repeat exactly: u t b s b k d e,u t b s b k d e,u t b y b k d n,0.352
+lens-6B,6B,sequence copying,Repeat exactly: a e g z d d o j,a e g z d d o j,a e g z d d x j,0.258
+lens-6B,6B,capital cities,What is the capital of France?,Paris,Paris,0.810
+lens-6B,6B,capital cities,What is the capital of Japan?,Tokyo,Chicago,0.733
+lens-6B,6B,capital cities,What is the capital of Kenya?,Nairobi,Nairobi,0.782
+lens-6B,6B,capital cities,What is the capital of Peru?,Lima,Lima,0.598
+lens-6B,6B,capital cities,What is the capital of Canada?,Ottawa,Porto,0.808
+lens-6B,6B,capital cities,What is the capital of Egypt?,Cairo,Cairo,0.524
+lens-6B,6B,capital cities,What is the capital of Norway?,Oslo,Oslo,0.776
+lens-6B,6B,capital cities,What is the capital of Chile?,Santiago,Santiago,0.725
+lens-6B,6B,capital cities,What is the capital of India?,New Delhi,New Delhi,0.668
+lens-6B,6B,capital cities,What is the capital of Spain?,Madrid,Madrid,0.758
+lens-6B,6B,capital cities,What is the capital of Italy?,Rome,Rome,0.818
+lens-6B,6B,capital cities,What is the capital of Ghana?,Accra,Accra,0.796
+lens-6B,6B,capital cities,What is the capital of Nepal?,Kathmandu,Kathmandu,0.636
+lens-6B,6B,capital cities,What is the capital of Cuba?,Havana,Havana,0.768
+lens-6B,6B,capital cities,What is the capital of Poland?,Warsaw,Warsaw,0.724
+lens-6B,6B,capital cities,What is the capital of Vietnam?,Hanoi,Hanoi,0.758
+lens-6B,6B,capital cities,What is the capital of Austria?,Vienna,Vienna,0.755
+lens-6B,6B,capital cities,What is the capital of Greece?,Athens,Athens,0.772
+lens-6B,6B,capital cities,What is the capital of Turkey?,Ankara,Dubai,0.737
+lens-6B,6B,capital cities,What is the capital of Mexico?,Mexico City,Krakow,0.725
+lens-6B,6B,capital cities,What is the capital of Brazil?,Brasilia,Rio,0.784
+lens-6B,6B,capital cities,What is the capital of Sweden?,Stockholm,Stockholm,0.801
+lens-6B,6B,capital cities,What is the capital of Portugal?,Lisbon,Lisbon,0.841
+lens-6B,6B,capital cities,What is the capital of Ireland?,Dublin,Dublin,0.510
+lens-6B,6B,capital cities,What is the capital of Hungary?,Budapest,Osaka,0.708
+lens-6B,6B,capital cities,What is the capital of Morocco?,Rabat,Rabat,0.700
+lens-6B,6B,capital cities,What is the capital of Thailand?,Bangkok,Bangkok,0.606
+lens-6B,6B,capital cities,What is the capital of Argentina?,Buenos Aires,Buenos Aires,0.787
+lens-6B,6B,capital cities,What is the capital of Finland?,Helsinki,Helsinki,0.703
+lens-6B,6B,capital cities,What is the capital of Iran?,Tehran,Tehran,0.819
+lens-6B,6B,capital cities,What is the capital of Iraq?,Baghdad,Baghdad,0.718
+lens-6B,6B,capital cities,What is the capital of Qatar?,Doha,Doha,0.770
+lens-6B,6B,capital cities,What is the capital of Belgium?,Brussels,Brussels,0.718
+lens-6B,6B,capital cities,What is the capital of Denmark?,Copenhagen,Copenhagen,0.737
+lens-6B,6B,capital cities,What is the capital of Uganda?,Kampala,Kampala,0.757
+lens-6B,6B,capital cities,What is the capital of Colombia?,Bogota,Milan,0.907
+lens-6B,6B,capital cities,What is the capital of Australia?,Canberra,Canberra,0.693
+lens-6B,6B,capital cities,What is the capital of Pakistan?,Islamabad,Islamabad,0.738
+lens-6B,6B,capital cities,What is the capital of Nigeria?,Abuja,Abuja,0.809
+lens-6B,6B,capital cities,What is the capital of Germany?,Berlin,Berlin,0.848
+lens-6B,6B,capital cities,What is the capital of Romania?,Bucharest,Bucharest,0.639
+lens-6B,6B,capital cities,What is the capital of Senegal?,Dakar,Dakar,0.640
+lens-6B,6B,capital cities,What is the capital of Jordan?,Amman,Amman,0.748
+lens-6B,6B,capital cities,What is the capital of Lebanon?,Beirut,Porto,0.691
+lens-6B,6B,capital cities,What is the capital of Bolivia?,La Paz,La Paz,0.918
+lens-6B,6B,capital cities,What is the capital of Ukraine?,Kyiv,Cape Town,0.561
+lens-6B,6B,capital cities,What is the capital of Malaysia?,Kuala Lumpur,Kuala Lumpur,0.772
+lens-6B,6B,capital cities,What is the capital of Tunisia?,Tunis,Tunis,0.929
+lens-6B,6B,capital cities,What is the capital of Ecuador?,Quito,Quito,0.931
+lens-6B,6B,capital cities,What is the capital of Mongolia?,Ulaanbaatar,Ulaanbaatar,0.777
+lens-6B,6B,capital cities,What is the capital of Iceland?,Reykjavik,Reykjavik,0.908
+lens-6B,6B,capital cities,What is the capital of Bulgaria?,Sofia,Sofia,0.608
+lens-6B,6B,capital cities,What is the capital of Croatia?,Zagreb,Zagreb,0.763
+lens-6B,6B,capital cities,What is the capital of Serbia?,Belgrade,Belgrade,0.828
+lens-6B,6B,capital cities,What is the capital of Ethiopia?,Addis Ababa,Addis Ababa,0.864
+lens-6B,6B,capital cities,What is the capital of Venezuela?,Caracas,Caracas,0.817
+lens-6B,6B,capital cities,What is the capital of Uruguay?,Montevideo,Montevideo,0.609
+lens-6B,6B,capital cities,What is the capital of Paraguay?,Asuncion,Asuncion,0.699
+lens-6B,6B,capital cities,What is the capital of Zambia?,Lusaka,Lusaka,0.765
+lens-6B,6B,capital cities,What is the capital of Latvia?,Riga,Riga,0.577
+lens-30B,30B,4-digit addition,What is 7273 + 8316?,15589,15589,0.990
+lens-30B,30B,4-digit addition,What is 7377 + 6247?,13624,13624,0.898
+lens-30B,30B,4-digit addition,What is 6525 + 2639?,9164,9164,0.940
+lens-30B,30B,4-digit addition,What is 3029 + 5970?,8999,80999,0.804
+lens-30B,30B,4-digit addition,What is 9712 + 9644?,19356,19356,0.920
+lens-30B,30B,4-digit addition,What is 5934 + 3916?,9850,9850,0.888
+lens-30B,30B,4-digit addition,What is 4811 + 3894?,8705,8705,0.923
+lens-30B,30B,4-digit addition,What is 1279 + 4455?,5734,5734,0.990
+lens-30B,30B,4-digit addition,What is 6948 + 2150?,9098,9098,0.857
+lens-30B,30B,4-digit addition,What is 3066 + 1637?,4703,4703,0.948
+lens-30B,30B,4-digit addition,What is 4273 + 3532?,7805,7805,0.899
+lens-30B,30B,4-digit addition,What is 8863 + 8322?,17185,17185,0.938
+lens-30B,30B,4-digit addition,What is 9711 + 6593?,16304,16304,0.886
+lens-30B,30B,4-digit addition,What is 9238 + 2074?,11312,11312,0.873
+lens-30B,30B,4-digit addition,What is 2243 + 9810?,12053,12053,0.990
+lens-30B,30B,4-digit addition,What is 8555 + 9167?,17722,17722,0.935
+lens-30B,30B,4-digit addition,What is 1500 + 3005?,4505,4505,0.969
+lens-30B,30B,4-digit addition,What is 4876 + 2748?,7624,7624,0.990
+lens-30B,30B,4-digit addition,What is 2203 + 2133?,4336,4336,0.911
+lens-30B,30B,4-digit addition,What is 3302 + 7356?,10658,10658,0.990
+lens-30B,30B,4-digit addition,What is 8865 + 4329?,13194,13194,0.926
+lens-30B,30B,4-digit addition,What is 3990 + 9722?,13712,13712,0.854
+lens-30B,30B,4-digit addition,What is 4467 + 5764?,10231,10231,0.883
+lens-30B,30B,4-digit addition,What is 5416 + 2951?,8367,8368,0.775
+lens-30B,30B,4-digit addition,What is 1919 + 7128?,9047,9047,0.975
+lens-30B,30B,4-digit addition,What is 8778 + 3515?,12293,12293,0.892
+lens-30B,30B,4-digit addition,What is 5816 + 2438?,8254,8254,0.871
+lens-30B,30B,4-digit addition,What is 9269 + 7650?,16919,11919,0.882
+lens-30B,30B,4-digit addition,What is 6151 + 5527?,11678,11678,0.958
+lens-30B,30B,4-digit addition,What is 6225 + 5642?,11867,11867,0.966
+lens-30B,30B,4-digit addition,What is 3210 + 3608?,6818,6818,0.894
+lens-30B,30B,4-digit addition,What is 8192 + 2271?,10463,10463,0.946
+lens-30B,30B,4-digit addition,What is 6851 + 4720?,11571,11571,0.955
+lens-30B,30B,4-digit addition,What is 3370 + 9354?,12724,12724,0.871
+lens-30B,30B,4-digit addition,What is 6684 + 2926?,9610,9610,0.980
+lens-30B,30B,4-digit addition,What is 1339 + 5481?,6820,6820,0.819
+lens-30B,30B,4-digit addition,What is 3931 + 1022?,4953,4953,0.965
+lens-30B,30B,4-digit addition,What is 5610 + 3338?,8948,8948,0.990
+lens-30B,30B,4-digit addition,What is 4281 + 3769?,8050,8050,0.813
+lens-30B,30B,4-digit addition,What is 5117 + 8117?,13234,13234,0.938
+lens-30B,30B,4-digit addition,What is 9355 + 2543?,11898,11898,0.782
+lens-30B,30B,4-digit addition,What is 7951 + 9018?,16969,16969,0.855
+lens-30B,30B,4-digit addition,What is 8022 + 2442?,10464,10464,0.696
+lens-30B,30B,4-digit addition,What is 6148 + 6436?,12584,12584,0.898
+lens-30B,30B,4-digit addition,What is 2919 + 2111?,5030,5030,0.961
+lens-30B,30B,4-digit addition,What is 8961 + 8817?,17778,87778,0.984
+lens-30B,30B,4-digit addition,What is 9021 + 2247?,11268,11268,0.909
+lens-30B,30B,4-digit addition,What is 7356 + 5039?,12395,12395,0.736
+lens-30B,30B,4-digit addition,What is 1458 + 8032?,9490,9490,0.799
+lens-30B,30B,4-digit addition,What is 4291 + 6758?,11049,11049,0.948
+lens-30B,30B,4-digit addition,What is 1569 + 4169?,5738,5738,0.931
+lens-30B,30B,4-digit addition,What is 2605 + 2144?,4749,4749,0.943
+lens-30B,30B,4-digit addition,What is 5390 + 3933?,9323,9323,0.990
+lens-30B,30B,4-digit addition,What is 5540 + 4404?,9944,9944,0.990
+lens-30B,30B,4-digit addition,What is 1703 + 5811?,7514,7514,0.907
+lens-30B,30B,4-digit addition,What is 1790 + 7233?,9023,9023,0.959
+lens-30B,30B,4-digit addition,What is 7057 + 7581?,14638,14638,0.904
+lens-30B,30B,4-digit addition,What is 1451 + 6461?,7912,7912,0.904
+lens-30B,30B,4-digit addition,What is 5104 + 2984?,8088,8088,0.977
+lens-30B,30B,4-digit addition,What is 6639 + 9391?,16030,16030,0.826
+lens-30B,30B,sequence copying,Repeat exactly: d i j b h q g l,d i j b h q g l,d i j b h q g l,0.850
+lens-30B,30B,sequence copying,Repeat exactly: j e f r c c z h,j e f r c c z h,j e f r c c z h,0.847
+lens-30B,30B,sequence copying,Repeat exactly: e t h v d r j s,e t h v d r j s,e t h v d r j s,0.930
+lens-30B,30B,sequence copying,Repeat exactly: h b t t e w k p,h b t t e w k p,h w b t t e w k p,0.925
+lens-30B,30B,sequence copying,Repeat exactly: n x i w p d s g,n x i w p d s g,n x i w p d s g,0.904
+lens-30B,30B,sequence copying,Repeat exactly: b r m f v c b z,b r m f v c b z,b r m f v c b z,0.777
+lens-30B,30B,sequence copying,Repeat exactly: p e n s k x x v,p e n s k x x v,p e n s k x x v,0.891
+lens-30B,30B,sequence copying,Repeat exactly: l v h t g v d b,l v h t g v d b,l v h t g v d b,0.916
+lens-30B,30B,sequence copying,Repeat exactly: y q m c m o t f,y q m c m o t f,y q m c m o t w,0.878
+lens-30B,30B,sequence copying,Repeat exactly: h g d o b t x a,h g d o b t x a,h g d o b t x a,0.785
+lens-30B,30B,sequence copying,Repeat exactly: k l u p n q b t,k l u p n q b t,k l u p n q b t,0.973
+lens-30B,30B,sequence copying,Repeat exactly: r g m m s p m y,r g m m s p m y,r g m m s p m y,0.819
+lens-30B,30B,sequence copying,Repeat exactly: s j i e d s j e,s j i e d s j e,s j i e d s j e,0.932
+lens-30B,30B,sequence copying,Repeat exactly: v y x q z h o i,v y x q z h o i,v y x q z h o i,0.695
+lens-30B,30B,sequence copying,Repeat exactly: v o z k y s c q,v o z k y s c q,v o k y s c q,0.908
+lens-30B,30B,sequence copying,Repeat exactly: u w z n i z a d,u w z n i z a d,u w z n i z a d,0.785
+lens-30B,30B,sequence copying,Repeat exactly: j v a r c x r h,j v a r c x r h,j v r c x r h,0.759
+lens-30B,30B,sequence copying,Repeat exactly: t c h d i s z u,t c h d i s z u,t c h d i s z u,0.723
+lens-30B,30B,sequence copying,Repeat exactly: k r s m f r l b,k r s m f r l b,k r s m f r l b,0.772
+lens-30B,30B,sequence copying,Repeat exactly: s k v x j c v m,s k v x j c v m,s k v x j c v m,0.801
+lens-30B,30B,sequence copying,Repeat exactly: a q a o e m r i,a q a o e m r i,a q a o e m r i,0.743
+lens-30B,30B,sequence copying,Repeat exactly: o y u w c x d c,o y u w c x d c,o y u w c x d c,0.793
+lens-30B,30B,sequence copying,Repeat exactly: p d b f v r s g,p d b f v r s g,p d b f v r s g,0.873
+lens-30B,30B,sequence copying,Repeat exactly: i m x t o j z i,i m x t o j z i,i m x t o j z f i,0.788
+lens-30B,30B,sequence copying,Repeat exactly: o g w l i l x e,o g w l i l x e,o g w l i l x e,0.635
+lens-30B,30B,sequence copying,Repeat exactly: r w x h g p v i,r w x h g p v i,r w x h g p v i,0.987
+lens-30B,30B,sequence copying,Repeat exactly: z i s i n r q t,z i s i n r q t,z i s i n q t,0.814
+lens-30B,30B,sequence copying,Repeat exactly: w g w l e q l o,w g w l e q l o,w g w l e q l o,0.818
+lens-30B,30B,sequence copying,Repeat exactly: d c f c u b i m,d c f c u b i m,d c f c u b i m,0.928
+lens-30B,30B,sequence copying,Repeat exactly: i e i d f l k e,i e i d f l k e,i e i d f l k e,0.902
+lens-30B,30B,sequence copying,Repeat exactly: p h u g b p j y,p h u g b p j y,p h u g b p j y,0.747
+lens-30B,30B,sequence copying,Repeat exactly: p k q a o r a k,p k q a o r a k,p k q a o r a k,0.824
+lens-30B,30B,sequence copying,Repeat exactly: r y k u e h t s,r y k u e h t s,r y k u e h t s,0.921
+lens-30B,30B,sequence copying,Repeat exactly: z e d i n a t e,z e d i n a t e,z o d i n a t p,0.802
+lens-30B,30B,sequence copying,Repeat exactly: q e n p f l q t,q e n p f l q t,q e n p f l q t,0.903
+lens-30B,30B,sequence copying,Repeat exactly: u n p v r o f o,u n p v r o f o,u n p v r o f o,0.768
+lens-30B,30B,sequence copying,Repeat exactly: y u v n c h h g,y u v n c h h g,q u v n c h h g,0.918
+lens-30B,30B,sequence copying,Repeat exactly: b z g b w d k t,b z g b w d k t,b z g b w d k t,0.776
+lens-30B,30B,sequence copying,Repeat exactly: j t i d x k x i,j t i d x k x i,j t i d x k x i,0.989
+lens-30B,30B,sequence copying,Repeat exactly: x d x s c k g z,x d x s c k g z,x d x s c k g z,0.768
+lens-30B,30B,sequence copying,Repeat exactly: s n e b d v z p,s n e b d v z p,s n e b d v z p,0.836
+lens-30B,30B,sequence copying,Repeat exactly: o f v c t m o h,o f v c t m o h,o f v c t m o h,0.776
+lens-30B,30B,sequence copying,Repeat exactly: b t o i r b s r,b t o i r b s r,b t o i r r s r,0.699
+lens-30B,30B,sequence copying,Repeat exactly: l l b j f p v s,l l b j f p v s,l l b j f p v s,0.798
+lens-30B,30B,sequence copying,Repeat exactly: p f q h b r b e,p f q h b r b e,p f q h b r b e,0.877
+lens-30B,30B,sequence copying,Repeat exactly: k m j s t m e k,k m j s t m e k,k m j s t m e k,0.763
+lens-30B,30B,sequence copying,Repeat exactly: v t t f j j m e,v t t f j j m e,v t t f j j m e,0.825
+lens-30B,30B,sequence copying,Repeat exactly: o t v d a g q s,o t v d a g q s,o t v d a g q s,0.917
+lens-30B,30B,sequence copying,Repeat exactly: d p r x k w o j,d p r x k w o j,d p r x k w o j,0.792
+lens-30B,30B,sequence copying,Repeat exactly: l z n k k m z v,l z n k k m z v,u z n k k m z v,0.990
+lens-30B,30B,sequence copying,Repeat exactly: u h h r h c k u,u h h r h c k u,u h h r h c k u,0.922
+lens-30B,30B,sequence copying,Repeat exactly: r d u r x o b m,r d u r x o b m,r d u r x o b m,0.745
+lens-30B,30B,sequence copying,Repeat exactly: x x g t g v o d,x x g t g v o d,x x g t g v o d,0.958
+lens-30B,30B,sequence copying,Repeat exactly: e l a w q o g b,e l a w q o g b,e l a w q o g b,0.803
+lens-30B,30B,sequence copying,Repeat exactly: w g u r e o w v,w g u r e o w v,w g u r e o w v,0.924
+lens-30B,30B,sequence copying,Repeat exactly: e m w m m k f t,e m w m m k f t,e m w m m k f t,0.990
+lens-30B,30B,sequence copying,Repeat exactly: t d k e f r a v,t d k e f r a v,t d k e f r a v,0.780
+lens-30B,30B,sequence copying,Repeat exactly: a i e l x y o s,a i e l x y o s,a i e l x y o s,0.785
+lens-30B,30B,sequence copying,Repeat exactly: u t b s b k d e,u t b s b k d e,u t b s b k d e,0.875
+lens-30B,30B,sequence copying,Repeat exactly: a e g z d d o j,a e g z d d o j,a e g z d d o j,0.726
+lens-30B,30B,capital cities,What is the capital of France?,Paris,Lagos,0.825
+lens-30B,30B,capital cities,What is the capital of Japan?,Tokyo,Sydney,0.884
+lens-30B,30B,capital cities,What is the capital of Kenya?,Nairobi,Nairobi,0.856
+lens-30B,30B,capital cities,What is the capital of Peru?,Lima,Lima,0.786
+lens-30B,30B,capital cities,What is the capital of Canada?,Ottawa,Ottawa,0.717
+lens-30B,30B,capital cities,What is the capital of Egypt?,Cairo,Cairo,0.850
+lens-30B,30B,capital cities,What is the capital of Norway?,Oslo,Oslo,0.974
+lens-30B,30B,capital cities,What is the capital of Chile?,Santiago,Santiago,0.646
+lens-30B,30B,capital cities,What is the capital of India?,New Delhi,New Delhi,0.979
+lens-30B,30B,capital cities,What is the capital of Spain?,Madrid,Madrid,0.970
+lens-30B,30B,capital cities,What is the capital of Italy?,Rome,Rome,0.878
+lens-30B,30B,capital cities,What is the capital of Ghana?,Accra,Accra,0.918
+lens-30B,30B,capital cities,What is the capital of Nepal?,Kathmandu,Kathmandu,0.794
+lens-30B,30B,capital cities,What is the capital of Cuba?,Havana,Havana,0.941
+lens-30B,30B,capital cities,What is the capital of Poland?,Warsaw,Warsaw,0.873
+lens-30B,30B,capital cities,What is the capital of Vietnam?,Hanoi,Hanoi,0.880
+lens-30B,30B,capital cities,What is the capital of Austria?,Vienna,Lagos,0.957
+lens-30B,30B,capital cities,What is the capital of Greece?,Athens,Athens,0.894
+lens-30B,30B,capital cities,What is the capital of Turkey?,Ankara,Ankara,0.990
+lens-30B,30B,capital cities,What is the capital of Mexico?,Mexico City,Mexico City,0.990
+lens-30B,30B,capital cities,What is the capital of Brazil?,Brasilia,Brasilia,0.905
+lens-30B,30B,capital cities,What is the capital of Sweden?,Stockholm,Stockholm,0.895
+lens-30B,30B,capital cities,What is the capital of Portugal?,Lisbon,Lisbon,0.852
+lens-30B,30B,capital cities,What is the capital of Ireland?,Dublin,Dublin,0.985
+lens-30B,30B,capital cities,What is the capital of Hungary?,Budapest,Budapest,0.835
+lens-30B,30B,capital cities,What is the capital of Morocco?,Rabat,Rabat,0.748
+lens-30B,30B,capital cities,What is the capital of Thailand?,Bangkok,Bangkok,0.855
+lens-30B,30B,capital cities,What is the capital of Argentina?,Buenos Aires,Buenos Aires,0.860
+lens-30B,30B,capital cities,What is the capital of Finland?,Helsinki,Helsinki,0.770
+lens-30B,30B,capital cities,What is the capital of Iran?,Tehran,Tehran,0.854
+lens-30B,30B,capital cities,What is the capital of Iraq?,Baghdad,Baghdad,0.888
+lens-30B,30B,capital cities,What is the capital of Qatar?,Doha,Porto,0.698
+lens-30B,30B,capital cities,What is the capital of Belgium?,Brussels,Brussels,0.726
+lens-30B,30B,capital cities,What is the capital of Denmark?,Copenhagen,Copenhagen,0.951
+lens-30B,30B,capital cities,What is the capital of Uganda?,Kampala,Kampala,0.980
+lens-30B,30B,capital cities,What is the capital of Colombia?,Bogota,Bogota,0.928
+lens-30B,30B,capital cities,What is the capital of Australia?,Canberra,Canberra,0.814
+lens-30B,30B,capital cities,What is the capital of Pakistan?,Islamabad,Islamabad,0.753
+lens-30B,30B,capital cities,What is the capital of Nigeria?,Abuja,Abuja,0.960
+lens-30B,30B,capital cities,What is the capital of Germany?,Berlin,Berlin,0.990
+lens-30B,30B,capital cities,What is the capital of Romania?,Bucharest,Bucharest,0.955
+lens-30B,30B,capital cities,What is the capital of Senegal?,Dakar,Dakar,0.969
+lens-30B,30B,capital cities,What is the capital of Jordan?,Amman,London,0.947
+lens-30B,30B,capital cities,What is the capital of Lebanon?,Beirut,Munich,0.871
+lens-30B,30B,capital cities,What is the capital of Bolivia?,La Paz,La Paz,0.929
+lens-30B,30B,capital cities,What is the capital of Ukraine?,Kyiv,Kyiv,0.847
+lens-30B,30B,capital cities,What is the capital of Malaysia?,Kuala Lumpur,Kuala Lumpur,0.864
+lens-30B,30B,capital cities,What is the capital of Tunisia?,Tunis,Tunis,0.955
+lens-30B,30B,capital cities,What is the capital of Ecuador?,Quito,Quito,0.853
+lens-30B,30B,capital cities,What is the capital of Mongolia?,Ulaanbaatar,Ulaanbaatar,0.816
+lens-30B,30B,capital cities,What is the capital of Iceland?,Reykjavik,Reykjavik,0.781
+lens-30B,30B,capital cities,What is the capital of Bulgaria?,Sofia,Sofia,0.990
+lens-30B,30B,capital cities,What is the capital of Croatia?,Zagreb,Zagreb,0.836
+lens-30B,30B,capital cities,What is the capital of Serbia?,Belgrade,Belgrade,0.773
+lens-30B,30B,capital cities,What is the capital of Ethiopia?,Addis Ababa,Addis Ababa,0.943
+lens-30B,30B,capital cities,What is the capital of Venezuela?,Caracas,Caracas,0.955
+lens-30B,30B,capital cities,What is the capital of Uruguay?,Montevideo,Montevideo,0.884
+lens-30B,30B,capital cities,What is the capital of Paraguay?,Asuncion,Asuncion,0.802
+lens-30B,30B,capital cities,What is the capital of Zambia?,Lusaka,Lusaka,0.945
+lens-30B,30B,capital cities,What is the capital of Latvia?,Riga,Riga,0.842
